@@ -1,41 +1,32 @@
 {
-  "generated_at": "2026-12-09T18:37:56.376859-06:00",
-  "generated_label": "Dec 9, 2026 at 6:37 PM CT",
+  "generated_at": "2026-12-10T21:04:11.214988-06:00",
+  "generated_label": "Dec 10, 2026 at 9:04 PM CT",
   "lead": "A calm daily scan of New Orleans with 36 fresh links across news, dining, entertainment, music, and 12 event picks, plus the latest local forecast.",
   "current_forecast": {
     "name": "Tonight",
-    "temperature": 49,
+    "temperature": 44,
     "temperature_unit": "F",
-    "short_forecast": "Mostly Cloudy",
-    "detailed_forecast": "Mostly cloudy. Low around 49, with temperatures rising to around 51 overnight. Northwest wind 0 to 5 mph.",
-    "wind_speed": "0 to 5 mph",
+    "short_forecast": "Clear",
+    "detailed_forecast": "Clear, with a low around 44. Northwest wind 5 to 10 mph, with gusts as high as 25 mph.",
+    "wind_speed": "5 to 10 mph",
     "wind_direction": "NW"
   },
   "seven_day_forecast": [
     {
-      "name": "Thursday",
-      "temperature": 62,
-      "temperature_unit": "F",
-      "short_forecast": "Mostly Sunny",
-      "detailed_forecast": "Mostly sunny. High near 62, with temperatures falling to around 58 in the afternoon. Northwest wind 5 to 15 mph.",
-      "wind_speed": "5 to 15 mph",
-      "wind_direction": "NW"
-    },
-    {
       "name": "Friday",
-      "temperature": 58,
+      "temperature": 59,
       "temperature_unit": "F",
       "short_forecast": "Sunny",
-      "detailed_forecast": "Sunny, with a high near 58. Northeast wind 0 to 5 mph.",
-      "wind_speed": "0 to 5 mph",
-      "wind_direction": "NE"
+      "detailed_forecast": "Sunny. High near 59, with temperatures falling to around 55 in the afternoon. East wind around 5 mph.",
+      "wind_speed": "5 mph",
+      "wind_direction": "E"
     },
     {
       "name": "Saturday",
-      "temperature": 68,
+      "temperature": 67,
       "temperature_unit": "F",
-      "short_forecast": "Rain Showers Likely",
-      "detailed_forecast": "Rain showers likely. Mostly cloudy, with a high near 68. Southeast wind 5 to 15 mph. Chance of precipitation is 70%.",
+      "short_forecast": "Rain Showers",
+      "detailed_forecast": "Rain showers. Mostly cloudy, with a high near 67. Southeast wind 5 to 15 mph. Chance of precipitation is 80%.",
       "wind_speed": "5 to 15 mph",
       "wind_direction": "SE"
     },
@@ -43,37 +34,46 @@
       "name": "Sunday",
       "temperature": 69,
       "temperature_unit": "F",
-      "short_forecast": "Showers And Thunderstorms Likely",
-      "detailed_forecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 69. Southeast wind 5 to 10 mph.",
-      "wind_speed": "5 to 10 mph",
+      "short_forecast": "Showers And Thunderstorms",
+      "detailed_forecast": "Showers and thunderstorms. Mostly cloudy, with a high near 69. Southeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%.",
+      "wind_speed": "5 to 15 mph",
       "wind_direction": "SE"
     },
     {
       "name": "Monday",
       "temperature": 59,
       "temperature_unit": "F",
-      "short_forecast": "Slight Chance Rain Showers then Mostly Cloudy",
-      "detailed_forecast": "A slight chance of rain showers before noon. Mostly cloudy, with a high near 59. Northwest wind around 10 mph, with gusts as high as 25 mph.",
-      "wind_speed": "10 mph",
+      "short_forecast": "Slight Chance Rain Showers",
+      "detailed_forecast": "A slight chance of rain showers. Partly sunny, with a high near 59. Northwest wind 15 to 20 mph.",
+      "wind_speed": "15 to 20 mph",
       "wind_direction": "NW"
     },
     {
       "name": "Tuesday",
-      "temperature": 54,
+      "temperature": 52,
       "temperature_unit": "F",
-      "short_forecast": "Mostly Sunny",
-      "detailed_forecast": "Mostly sunny, with a high near 54. North wind 5 to 10 mph.",
+      "short_forecast": "Sunny",
+      "detailed_forecast": "Sunny, with a high near 52. Northwest wind 5 to 10 mph.",
       "wind_speed": "5 to 10 mph",
-      "wind_direction": "N"
+      "wind_direction": "NW"
     },
     {
       "name": "Wednesday",
-      "temperature": 55,
+      "temperature": 57,
       "temperature_unit": "F",
       "short_forecast": "Sunny",
-      "detailed_forecast": "Sunny, with a high near 55. East wind around 5 mph.",
+      "detailed_forecast": "Sunny, with a high near 57. Southeast wind 0 to 5 mph.",
+      "wind_speed": "0 to 5 mph",
+      "wind_direction": "SE"
+    },
+    {
+      "name": "Thursday",
+      "temperature": 57,
+      "temperature_unit": "F",
+      "short_forecast": "Sunny",
+      "detailed_forecast": "Sunny, with a high near 57. Northwest wind around 5 mph.",
       "wind_speed": "5 mph",
-      "wind_direction": "E"
+      "wind_direction": "NW"
     }
   ],
   "sections": [
@@ -84,61 +84,61 @@
       "empty_message": "No fresh headlines were available for this category during the latest run.",
       "items": [
         {
-          "title": "New Orleans announces new event replacing Essence Music Festival of Culture after fallout",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmQ5Z3daQTQ2dzF3ZWxPankxWHE3SnNJNC1oMWxUYl9ZcnNabnB0ZXlmYlhDbFFiU3U3eUVvNi1iRTcwWWdSV0ZRX2FSNjA0azZWaFV4Q2hVNDBpeW9QTG12d1pwNDJDRUpNOTdEcmg3eGZCN2lYbFZGV29NR1FtS0w2ODlHUzg0bUJCeDQ3OU43X2otY3VmaTVtNXQ3R0FJR1RIUDJtd3hTNVZUeHgyUE5KQ01feFRWR004MnBNZnJOR0Q2aU1tcmFZdw?oc=5",
-          "source": "WSLS",
-          "summary": "",
-          "published": "Dec 9, 2026 10:00 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "The Black Promoters Collective will put on 'ONYX Festival New Orleans' as Essence replacement",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGRESmdqMzF3VjFKN09EZVhPM3Zldk11V1ozQ1JTRmM4Vm1DSGhSMWhjVU9COS1CRmZCblVIRThZNUpsajBTRjN1eDlvRkxtc3BmRGFnRkkxTkpjMTREM1VzUWJWdWNZZHgtcGtacWZNRVdyVXcyRURHVDFzSUowMXlxNDNwZGl1LXpKWk54MElkTEE1Rnc?oc=5",
-          "source": "WDSU",
-          "summary": "",
-          "published": "Dec 9, 2026 8:32 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans launches ONYX Festival following Essence departure",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmJJZGxZd01jXzlmZG1PRWpYRmxoal92bzNlRXRLbzU5OVppdnVUREFtYlNPRzZwRnd2QmhlZktOVldJTHBSQkxYU1VZejV6dDhsMkl3b3hGSGZWcDU4cVVhZGtFOFFRYXdvdHA3UVg1REZzUVU0b1J6SnZEWGJXNEJoRm01WVdjbW1nUzVabGw?oc=5",
-          "source": "New Orleans CityBusiness",
-          "summary": "",
-          "published": "Dec 9, 2026 7:18 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "IN MEMORIAM: NAACP New Orleans Branch President Ronald C. Coleman Sr., Dies",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaEJFempGVDZfMk1Pby03VXZRX1MzWU1GWHN1QlhQY05La3B3Vm5oV3VqZGVuMGIybGUzd2l1bnY4UTVJU3JXbVZITzdvaXBCNkFKVXdpakt3YVQ2eGFsMjhZSkZ6QjJGUHFyRmpiUDJrQU9jNFlkOV9rMnRVTFZLOG9ibGpxUmpGam1HSDVOcjk5d2FjNWE5WnVB?oc=5",
-          "source": "The Tennessee Tribune",
-          "summary": "",
-          "published": "Dec 9, 2026 3:31 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans announces $72 million budget surplus as of October",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU0EwY1BPZmxQYS10bnZnQjhKZjhDMUJvOXlIOEZWMGFkaVBKaDRUUmtFX2hFeFpfVy0tU2YwM1Q0QzJOa3BJcWJoWHVSTHp3Y0JIRXlWRHh2ZzJIYzUzSDZ0WG44aWtINk5RNmNsZnhobFFVc1ZBeWx3VXF3UDh0MzRvTlM1Wm5Vc3BGSlpMcWJWT05LSlMw0gGrAUFVX3lxTFAtcU1mekVuV1dmdzVOenJNQnBsaEFSS05PYjRGT0hObk9BaVAwUTZsZElLWjlfNmd4czU4OEsyU2hGSjd5dHo2SXlWR2haNWtma1IxRDBiNGRoMWJDMjhQaHhzRDBDU1dZczM0aDdLN00ydWZhRG1JdW9GQTBjQW5sVldFZERIYW8xMGRwVFk3aW1iVEhucmhLZkVCcXp1TFV0cnNXLUVTYWNOcw?oc=5",
+          "title": "Ground broken on Rivana apartments in New Orleans\u2019 River District",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRWZxX0lFdGNLcVM4RXJEaFFTRmdNSVNhb084MW5mVFZMTGtaemtXZ0N4X2YtajdOMG55YnowZTVWUlA1TzN3bmxZUHp2STgtbkpRM3ZUS2pWTjhzT2tEcXdZaXNfYTVIUkVmWlYzYXdqMXMtVXptX1FrRHB3ZEstdERjNk5vT3pDTFFTa3owY0hWVGJWckZWV25aSdIBrwFBVV95cUxNN1VZOF9kd1ZuTkdzTUNSZFZlOE80UlczNkdadXY3MXFrTTN2TXhtbWdSakk2YVRYOEFiSWJvV1FpOWVsZVhhc25jUTNCdllQU1pHNzFjdXVMckp1ZHJpb0tTajIxXzNZQTdSMjhCUzcwUXdQNlJ2ZGg1TFVISW1DckFuN3pYMm8zM3gyU1dvWmFVR1VMUlpab1ExX05pbDNUXzMtWW1UcFdhdmpRbTBR?oc=5",
           "source": "FOX 8 Local First",
           "summary": "",
-          "published": "Dec 9, 2026 1:29 AM",
+          "published": "Dec 11, 2026 2:56 AM",
           "eyebrow": "City News",
           "location": "",
           "calendar_url": ""
         },
         {
-          "title": "SWBNO new budget calls for $9M for repairs, New Orleans City Council raises questions",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcmdnRWg4b09hOGpNMlVNNml6UXFlamtISWRlWFRjdUcxOHRYVFRiTFBhZWh4UkhTeE5CQVZHOTVjRGhWSjY5X1JnZTU0eFRnaFlrRjhBeUJFMEIxRlJYUVNOeEhaVUcwWXFabzM5VHMyLUdRakxyNy1RUlhRMDFuYzVtVnVLM0ZWNGRnZklLMmRLbUhCMHRISDQxWm1VcDlmaGN1Y2dXb3Zjd3BpZTQtQ0F4MVctRkVMQkZtSnVUT1lRb01udHpBdElnTjUxcFpMTHdROF9Ybk1GbUlUZ3pnY0hPSGp2VGxOV29xZUZUWTd4OVFJa3ozMXc1Q3lWbTVO?oc=5",
-          "source": "WWLTV.com",
+          "title": "Essence Festival Moves to Atlanta as New Orleans Launches Rival ONYX Festival",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTFFUVFpYjZ0T3hvaW90Tl81bERUWWNTQW9GamJGVzhMaS1VeFlHa2lZNHB3R3dtYnp2NVFXYWxaSl83SUNmbEtScXZ1aG55NWg0OC1UOWVoS1R2a3ktZEtkMU9IdC1ieE1sRWNHR3Z0bUlXZVNRT0lsTEMtY0trZ1JEQTZyYk5QNmtSMFZ0MA?oc=5",
+          "source": "TicketNews",
           "summary": "",
-          "published": "Dec 9, 2026 12:10 AM",
+          "published": "Dec 11, 2026 2:44 AM",
+          "eyebrow": "City News",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "New Orleans residents raise concerns as City Council weighs data center regulations",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYktnT0tLY09rV3kzaUF4a3VaTGpiQnBmSldJMFNUSVEtMDN0NGVlU2pwMVB6RThXRmQ1TU5ITno0Z25vT0dheFUxVFBURmdpejhKSmd6MVdnd2M2Z3ZUdTVYZkhXX1V4OTRJMjFUbEJlY0ZhQjgyY3VQM013dHkxLWtMV3E4MHVucGMxX1RLaTVYaHBUdTRRQi0xX2EzUEpwWXhCUmxpTTMxcnlxNEtrMFpuU2tDN19iSUg5bTFiMTdFZXhUZEtQbGNtVHNzU0RqX1BRZmt6ampKVVlieFk5Qk9KVVZYYTlaRTl3LVF2b3k4aFByZlN1SklQNUttRmpo?oc=5",
+          "source": "wwltv.com",
+          "summary": "",
+          "published": "Dec 11, 2026 1:05 AM",
+          "eyebrow": "City News",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "New Orleans City Council considers regulations for data centers before proposals emerge",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUUEzUkJzTS1LVVE3c0g0NnVqTnNTVy1ITVdVZmE1Vzl3T3ZBTm5OMER5VENHUU5kWl9TcVliZkNVSjBCdXlNRmVmaDFZR1E1ejc3VF80bnRxc2tkRUZGYm96aGdVZFRoVUxMeHJnWUpMNTRtbEVMRnRQUmgxbjZ3TzFIdHdLSnF4aDNuUjRaYk1CSW0xQjZ1aFFuS2daaGpSNkFkT1V2akRmMXNmVlAzZjNEejdEZk9lbGEyRVlqN3c0VzJuMkk4cGxjeXJvQ1FsTll0bFNtbDdlRnRWejlscGZFekluX29SWkI4NktoSjVJN2FrZ0ZJcHYzZ1QxRTFGSFcwcHFYUEs?oc=5",
+          "source": "wwltv.com",
+          "summary": "",
+          "published": "Dec 11, 2026 12:04 AM",
+          "eyebrow": "City News",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "New Orleans City Council starts process to restrict large-scale data centers",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnBSbHc3d0ptTXRZWHJRcXc4LS00dGEtaHp3cTZLRThjQUtnUlBIVy1PQzhDUmV4Y05ONTUwSDR1ckVYbTFReXJLQ29ob001NGhjYXVhWkNFTjZ4NXUwejhhMVpwX3h6bkRDejdpc1FGMUVQQldEM2pvdkN0YVZzLVFiNjk4am9lQTZaUWxsUXVMTmdzYjZjUlgxZXBvVzg2VzNJV1BpSjNLZWFQZmEzaXFFUTVXd0JZd1o0UVZDNnZGUQ?oc=5",
+          "source": "WGNO",
+          "summary": "",
+          "published": "Dec 10, 2026 11:22 PM",
+          "eyebrow": "City News",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "After pushback from residents, New Orleans council pumps brakes on data center vote",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlBfNXZ1LW4ycVkxQXhLNmJVNnEtR2hMdV91a1ozM3paS1h0TVNCNG9IRVFSWlRmdFdEM3hoTFM5NFhaSUVIU0V2dmtqdE5YRW95R1I4Z2U5RHU4d3N0V05YX1lWOHJfSUtsa3ZBN3ByYTNabE5iNjNWWXBrbnFOWW1ET2s?oc=5",
+          "source": "WDSU",
+          "summary": "",
+          "published": "Dec 10, 2026 10:54 PM",
           "eyebrow": "City News",
           "location": "",
           "calendar_url": ""
@@ -152,11 +152,21 @@
       "empty_message": "No fresh headlines were available for this category during the latest run.",
       "items": [
         {
+          "title": "What Is New Orleans Soul Food? We Tried It At This Gen-Z Chef\u2019s New Restaurant",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TVUcwaVRmX3FiREw3Z1puaUU3cjBGeW1YTzU2R0N2LUFBb3lHcFpqSFhNbVVYa0VfaEtESmNfTGJ5dURtTEHSAUtBVV95cUxPR1RzYTJQRDN1T3lORkdObDlUbzM1YzUwVVhTN0NMTFIta2ZUMm1ZT0g5NnBvWk9xU015d2pwanhNeHFfR1J6SmI1RGs?oc=5",
+          "source": "Eatbook.sg",
+          "summary": "",
+          "published": "Dec 10, 2026 9:30 AM",
+          "eyebrow": "Restaurants",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
           "title": "New Orleans launches ONYX Festival following Essence departure",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmJJZGxZd01jXzlmZG1PRWpYRmxoal92bzNlRXRLbzU5OVppdnVUREFtYlNPRzZwRnd2QmhlZktOVldJTHBSQkxYU1VZejV6dDhsMkl3b3hGSGZWcDU4cVVhZGtFOFFRYXdvdHA3UVg1REZzUVU0b1J6SnZEWGJXNEJoRm01WVdjbW1nUzVabGw?oc=5",
           "source": "New Orleans CityBusiness",
           "summary": "",
-          "published": "Dec 9, 2026 7:18 PM",
+          "published": "Dec 9, 2026 7:21 PM",
           "eyebrow": "Restaurants",
           "location": "",
           "calendar_url": ""
@@ -172,19 +182,9 @@
           "calendar_url": ""
         },
         {
-          "title": "The Future of New Orleans Hospitality: Dook Chase, Meg Bickford, Neal Bodenheimer, Nina Compton",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaU8xZ2JhLTFhMFFQTEk4VVVKUVJzTDhzalBNa002TXZRb3JPRXQzdHg2VzdVT1BoSFlSRmpRUXM3RElCUkQ0MTVJc2JRTmpQeFlEZXNyMDA1ZEx4MkNZMFo2VzlqMEZZY0xEcEY5dmU1QzBiR0pRTjIzNjdwNFVCTjRVT1ZuMmZUSzRvdlRGVzVtVEFjTkZ6WkhXdnVab2FERV9haVBJYkNPNGpHcnVlc3Jfbzdlc25Bd1k1RHdRN0pCbFN6S05tMjVuay1XVkxJOUVXakh0aExkaGR4TWd5VmtzMlNBQVFkVjVQSUFYU19VdmNzZTZKVTZyZUUwb2130gGGAkFVX3lxTE16Wkw4MzdURUNwMnpBMkRXSGtaSFg0V2xwalBENERVNXBRTFFNVXMwV0ZXazd6clpNbnl1TGJCQ016QUVpaUNDTGVZM0U5NV9DS1RhWUxsbTdzRnZpcmd4U0diWXdNaEtiTXp1aG1YdWtibUFORTFRVS1ncER3YjdSelNDeklTVi1kbTlnSDBEcjB1SFJVNThNS2xKOUhrUjZhY1BKSU1QY002TWF2SVgyTE9oS3I0WjFXai1EZmE1SldqeFdrd0tkSHhaeU9XT0FxZ040anFBNzdhQllScHdYZDVXRVZ3eExnWDE0MHpqRDYtZWQyMWZoSWVrN2tGQWdDVGV5V1E?oc=5",
-          "source": "NOLA.com",
-          "summary": "",
-          "published": "Dec 9, 2026 7:00 AM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
           "title": "I-10 East at Chef Menteur Highway reopens after crash, vehicle fire",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSmxZUVBhd3NtZkN4Q3E2Z0xzMmNtV29uQU5yNVJfdDh2MVFSVERtaXNyTG52bjBsSEFIWEZmUm5USk1LWnppblR6TDBTTHB3REJJSHloU092TXB5WjV4OEIxSEZ1REJIeVdvQWdjQVZNaFJBNmN6OEZrcW1GanRfWE41NkVpUkdNci13NDdnbmY1Znh6eWJYMWFpRGY5dTBHSGk5elppYVNkM0tiMzRrZkhsNFI2TVhhSmhacGhsMnlpMTRaRmwzaUxnUUN2Vm0ybWJkTG5SRUFFQXAzaG55SDZGWUM?oc=5",
-          "source": "WWLTV.com",
+          "source": "wwltv.com",
           "summary": "",
           "published": "Dec 8, 2026 11:18 PM",
           "eyebrow": "Restaurants",
@@ -220,61 +220,61 @@
       "empty_message": "No fresh headlines were available for this category during the latest run.",
       "items": [
         {
-          "title": "This new festival will replace ESSENCE Fest in New Orleans in 2027",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV0RZWlpXNXA0RWZnaXcyWDB1Q2hVNnpBQnZ1ak1kUXpKU2g0cEJocng0SkVOSUc5ODVKYzY0S0p4TmtGWGFIMVZMMTFxREZtOWNRWUppRjdsX3JfMWEwNTI0dUlKdk1GX205ZTJjakhJWkdWWFJPTkl5S1RsUzdjNUVGX2piSEdRa3FzUTMyeUw0dnpXV1lLSlRlSDBZTFlabGlVWUhibFhGek1ZNkpqbXhyODNDMFBmWDNrQ0FNV2E3TEtLdWZ6OWdDQVEwZnN6V0JzeHJmRVVZWnlncEV3bEZIR01ZM0tzUER0QnRUUTYtZF84RU1iVWRLQnY?oc=5",
+          "title": "Essence Fest is moving to Atlanta, while New Orleans unveils Onyx Festival as its replacement",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk1DZWpBcGZSa3ZTaERTaDBObHR4MXNWYld6emlYWml5NkFpeVlKRTNTMWpuVDUtNmNkRVAwUU12WUVzeDRIbDZ6dHpuZXEwdXFoUTdxT29sajhEN2g2azhNWjRyRzhZNS12aTg2R09ZeTdiTXN2S2FETTdEaTNQQlE0d1RjbDVaMVFYRkozUDBEZk1GbWljQmZOWDhnRDRUWktYdE8wUjlYWVJjd0dtelpMcVNyN25W?oc=5",
+          "source": "Los Angeles Times",
+          "summary": "",
+          "published": "Dec 11, 2026 1:58 AM",
+          "eyebrow": "Entertainment",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "New Orleans launches ONYX Festival as Essence moves to Atlanta",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakEtdDhSUFpnNHkwaFFuYlZUc2pUclVHZHdScFhUYUZmbEU1anIyWjBqOXlxOXA0Yy1kUXpZbDdPN0ZidndSSU9qZVVkeUZ3RmxRREFJbFNfcU9lVUFUZjRxdElJVzBKUlk4UFJFc0tCT0JTZ1plNTFvald2bENuX053Y2dyTVM3d3RLdzVWU1RiejFoUVZ1Vmd3bUxwMUpy?oc=5",
+          "source": "The American Bazaar",
+          "summary": "",
+          "published": "Dec 11, 2026 1:43 AM",
+          "eyebrow": "Entertainment",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "New Orleans Announces ONYX Festival, a New Fourth of July Celebration of Black Culture",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGJ3UzlzalRxek1UVDBuTkJMVmlROGZRMDZOWWhkRXo4RDRieDZWaTNaZWoyUXhtbnd6MHpHVXFvVWpHYUFHbEhCQU8tWVNmQUxHY1pzSGlZMmtpYzl0TE9zelNlSDRDLUplb2MzcHEtRTZDVnJCMjA3c0NnVmdWaW9YaTJ4Nm1mNEFnMWstWmJoYUZj?oc=5",
+          "source": "Complex",
+          "summary": "",
+          "published": "Dec 10, 2026 7:49 PM",
+          "eyebrow": "Entertainment",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "A major Black culture festival found its new home for 2027 after more than 30 years in New Orleans",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmNCTlRTZDdCSlFyMDNZQzdWZ0tuWlllSWN2MWFtRms1Q1FHMi1LaTNrNy01SmVkMG9SWDR0NHdkb2FCeXRxVko0ZzZCWUYxS1R5MWhVRy1DV0xGcjV4cG9oYmpDYTZnU2JNeDV0YzZHNS1hbUhpTzN6S0xxNWNQTUNINkFCQUFvRjZ6Z1YzNFhlVmY0VWtXT0NhXzNsV01qTUdvYTlTQWN6aEUyeWt4bDUzQXp5WUFNVWVJ?oc=5",
+          "source": "12News",
+          "summary": "",
+          "published": "Dec 10, 2026 6:41 PM",
+          "eyebrow": "Entertainment",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "New Orleans Unveils ONYX Festival to Replace Essence Fest",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUQwZ18wa1A1d0FZMUhMMEpuZDJWM1lFWEJyNXFqQ1JSMWpaYTVZdzlQSmJRLTN2ck9kMkxJWnZfX2FLRlF1RXU0Q0hCT1g1TmVzNDFQVEk3WlA2c3RvRWdITlRyY2xEaG5YUFVya2NJUHBiR1VWaWExR25rUDRJTF9HeXd0YlE?oc=5",
+          "source": "Rated R&B",
+          "summary": "",
+          "published": "Dec 10, 2026 5:36 PM",
+          "eyebrow": "Entertainment",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "ESSENCE Fest announces move to Atlanta",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSXZXZ2RmM3lydmxqTmRHU2p4WXpKYzByLXFFY25uVEtzaEZyU2wtOENERVhkWUU1WlkyUXk0d29mU0RRN3NKRGFzODZwU2p6bWlxYWFpUmtSdDNZMmZKak1FZ29kTW1hQllUWlotV3JuYlFmajJzSHY3bDhBM0x3Zy03eXhsTTNmWkJEOGVWV05iam1UR210cXphQXNSV29rb0JtRm5XTTl3X25sUEgtbFBxdUpxNFNWeC1IZkFEcDR0cnlPcHJ6UER0ZVVCa01Qb2JYWVBrN1JyMjllbGNEaWNhNVhtY01UdDdZ?oc=5",
           "source": "wwltv.com",
           "summary": "",
-          "published": "Dec 9, 2026 11:04 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Can ONYX Fest Win Over the Black New Orleanians Essence Fest Left Behind?",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15c20wVHVyMFZHZ2ZBUm9UTV9oZXJkcV9aZ0ZKMk5oMFBZVHRsSXR4WVhZN0t3Q2RZejBkUWROcjhZbWVPaFB3aWVIRDl4OE9vZVlOMDRXMERUM2M3Sm1CUi1ScW51TjJxMUJUZS1EWXVSZw?oc=5",
-          "source": "Capital B News",
-          "summary": "",
-          "published": "Dec 9, 2026 11:00 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Onyx Festival to replace Essence in New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGRVeGpJb0hlTjJPMlNiLVBkaGpoTVdKUHJ1SV9yWDB6YXdFSURMeHIxaXhFREwzZTduT09qWEJlZzR3ZE1MWjUzRXZXTjlpVGtuZHpxUWxNc2tyWkZCUUk0VVVKQkl1TEhza2xZZHBCTjhyRTQtQTZMYlhvR2xIWXc0cDhZc1FWS1c0Qk1sejFnZ2tQT2hIZnBabkRBTWMteXUzY210aWxEOXh6czJ0TUh3?oc=5",
-          "source": "Axios",
-          "summary": "",
-          "published": "Dec 9, 2026 10:50 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans Announces Plans to Bring a New Black Festival to Town in Place of Essence Fest",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzd5VG14R0RNSWxuSTl6N2dJNlE0Zm1SU0xjVWpTVE9LUWl5X0FBZVhfSS05YVZpRmFxWHNSSzZaeW9RaWNSRWZoSGhUT012MXcxVkFlUC1jTDBLdWVkV0xYNlFhNGY3c0ZXQXh1X1FzOFlMTDBHRUplbnRzMndQcXk0RkRfZnlBdFpKUlhXS3I4VkhJ?oc=5",
-          "source": "The Root",
-          "summary": "",
-          "published": "Dec 9, 2026 10:49 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Onyx Fest to replace Essence Fest in New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjZiLVRPcVVtNGRvWFJjQV94MzhCeDFyV3UtZjVUeGZYWngtcWY5akZfeTFnTXRxT1BMUXRfa1ZWaGhIcEpBcXp2ZFhZTDBFQ1RUVjJ4QUpkX3Joc3VHLVJNSDdwRFBqZXhWaDRMR2V5RzllR25STmtMbUNpU08zNnNORE1icDQ4MzFZLWNHSVZGcHR4LXhfb2Uta0ZnU1JIVHN0LTVjY1pqQ2FEc3RhUFM4dkZsamp0RnhOTnVrRjFEck5pN29yVjc4Y3M?oc=5",
-          "source": "11Alive.com",
-          "summary": "",
-          "published": "Dec 9, 2026 10:09 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans announces new event replacing Essence Music Festival of Culture after fallout",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcTRzYkxWbWlLemZRQ1NYc1hNQlE3S1cwTV9ndHQyVmE4Tk9lSUJCTlN6QkNUNXQ4T0ljbmlPeEQwTUNjUHJpbWNfQVhsZW8teVhIYWwzUXRfWTZrZ2xubVFMSllJNmR1UTlvZU1Qa2tjUS1BRWRoQnlJb1pXOEZad3RXTVNCWGRhdkR4U1FDR3RhaDZma3N4cGY3c3NQNS1wNGF4RUFxY0EwaG9vb0JnMUdPLURWeUx1ZDVXeTVsejhORTRPUG53b1JacVdaUUpKRC04RzRfNkUxX2luOXRtS3NTb2RxMzlBNHRQaTZTZEx5R2Z1LTRIVWVMQnpVSk93NnFUTE93LXBMSFRHWm9lcEFBUGdNNWFoYjdN?oc=5",
-          "source": "Bozeman Daily Chronicle",
-          "summary": "",
-          "published": "Dec 9, 2026 10:00 PM",
+          "published": "Dec 10, 2026 5:00 PM",
           "eyebrow": "Entertainment",
           "location": "",
           "calendar_url": ""
@@ -288,21 +288,41 @@
       "empty_message": "No fresh headlines were available for this category during the latest run.",
       "items": [
         {
-          "title": "Cumbia Fest, Leonard Fournette\u2019s jersey dedication and more events around New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLTdvdEx4YmQ4OU5rSVZUUHRhRUhKRnFsazZLRHg3UzhKSTJ2cTNYalFqbzh0am5CaGQ4SUVQRmd1NExSV3ZHSTA4Z0duVzdET0pVNjhqVm43Nlg0X1VzX3I5SEM0UUQ1OG14a2gweEVadVNqM1MyZlpYSUxCRTFUa3hETy1GMzdFYlJGdVZsUUs1bjMzNUI2dFhjVHlUWFI1RlM1Q0l2Q0JfRmpuRmkwcXNJMnY4MkFiWjNaREIwOW9VSjDSAcgBQVVfeXFMT1Qxc2ZKOGhZZDJuTGlYRHZvU1F6c2RpLUc5eTQ0VGdzZVFBSHQxSjdQTWs0UDdQUXd2bWVnUHZ5UXZPaDZCZ1lTRThET0JETVREZFhEU2s1NXl6NG94eGVhRE1wdV85ZFBoUF80dC11dV9uTFdTWkF3NDA2X3poeHVaWGFnOXQtVUhlLXlKVWE0TENSZUkzZllMb1VMZjA0OHd3THhwN0xYNnYxc3NLVzh6bUZBV1hoMzdWRzdtQlJ6eXNoY2o3dFg?oc=5",
-          "source": "NOLA.com",
+          "title": "Jack White Is Taking \u2018Frozen Charlotte\u2019 on the Road With Red Rocks, New Orleans Jazz Fest and a Brand-New Portland Venue",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdXp3YU9yRTVoNnNveWI0eU9oRi1HakFTNDNFcWpLLVNsWndiYk1LQ2FsMGtTNFRlVFB0U3BlS0p2U2stUmQ3UHdrZ3RxcE9MTUlsUVZMQldUMG84OUItZ0ZwTXhTOXZYTzExVEhyNFhhTlFDZDNETVV2M1RRSEVScE5fRHFmWHRKQTFsWnBFMndFYzNESURpenpYbV8zUVJrS2JsZnFOb0taZW9QWEx4SGNDYjQ2UW15QWxEVEVWWDJWaEZGMzlTN0NPRHpYa2RxLUF3dkpCc094N0lweFdhTk5OUXlTS2J5Z3J3NGJqRFY?oc=5",
+          "source": "That Eric Alper",
           "summary": "",
-          "published": "Dec 9, 2026 6:00 PM",
+          "published": "Dec 10, 2026 10:16 PM",
           "eyebrow": "Concerts + Music",
           "location": "",
           "calendar_url": ""
         },
         {
-          "title": "New Orleans - Music, Cuisine, Festivals",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBucXlUdFhocWlNaEZNQ3JRb0R5N0U5WTlRczdZVFlxSE5TbVFIVy1qcmFnY3hwRFBuVEotcTNtQ0w4ak5xNHBuMDA4R24tUXVwMWgxbFdCZ0xIWVl1TjY1dklhRTJPVFlQTjFkUUxKTE9NYkQ1ZzNr?oc=5",
-          "source": "Britannica",
+          "title": "'Christmas Without Tears,' Zebra and more music in New Orleans for Dec. 10-16, 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNb09FeXZLMzdua3A5SV9tQVpHcW13RWNrMFZFcEtFa2thenJhX3NsdFI2NTUycE42WlktYkNMU044c0dheWlmMmp2amNubktKc1lIN1kySWtBeUgyZTl4LXNEem5yRUxDRXdmeE8xLTlBbzZ1dWRPUzkxY3U3ZFpFamRFbUF1bU01Vm9ic1ptN3FJdWp2Z0JpaXEyNDdTNlpvQTFhbWRqUzVZeEdnZnR5ZWhneWNvYko4b084WDJsLWF0eEQ0Wm4waHBqREdlc0pta0JkUjhFTzd2T2hhal9IeW9WSE1kc3h5NlhOdVNobzQ2SGs0aHZRaUdJUE1OeE9NSGlHQtIBigJBVV95cUxNYWUxZEpfYzJIa2VPSUFpRko0UF9rb3RGVDk0dExWMlVHN1NfR3hTZVFCZE85Rnp3M0lSLVNzWUVRNzdIVUluZXE2Wmh4NGxsMVJiMDNET25PSTMyczZXRHpOUVBDTkczTWd0TXVKQktjc1RIUDBEbzNKZFl5UERWRHBfMGtjcW5mVTR1cUQ3Z1dDR3YtTmdfejdFaGk5bXlzOUFfUW1XS2VlU3FiUkpmS1RxbHEyUWNVZXlrTy1OaFNrcnc2ZGRaUmF0VmZGNUMwVDRQQWVaaWRRc29rS1lVUmF4Mzk0NlU0TkdoSV9TUVh2REp6MDBTOElMOFZBdmI2M2k4cmpWSTFDdw?oc=5",
+          "source": "NOLA.com",
           "summary": "",
-          "published": "Dec 7, 2026 8:00 AM",
+          "published": "Dec 10, 2026 4:00 PM",
+          "eyebrow": "Concerts + Music",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "The Daily Star Events - James Martin: Wednesdays at the Carousel Bar",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3RaR05qNDlSZlR6LVR4b1FuMVo3Uy1TbzJtbUtNb1l2aGhXV2hSZ1NxaDlQb3hCUkkzemw5dllLSUx6a2xPTGJlUUZDVjFIc0wzOU5tYUZXNGpSVmZlT1EzV2NSOEsyRmNubTBVQS1XZjdzTS02aHVNcHZ6SlZSVTJaWExjUnUxdm4yQ21qWElMYWRDTl9fUk5PWDV6STZiRE5PTkJaSy1LVFpiRjRKclhZdEFJaGR5?oc=5",
+          "source": "hammondstar.com",
+          "summary": "",
+          "published": "Dec 10, 2026 12:49 AM",
+          "eyebrow": "Concerts + Music",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "Cumbia Fest, Leonard Fournette\u2019s jersey dedication and more events around New Orleans",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLTdvdEx4YmQ4OU5rSVZUUHRhRUhKRnFsazZLRHg3UzhKSTJ2cTNYalFqbzh0am5CaGQ4SUVQRmd1NExSV3ZHSTA4Z0duVzdET0pVNjhqVm43Nlg0X1VzX3I5SEM0UUQ1OG14a2gweEVadVNqM1MyZlpYSUxCRTFUa3hETy1GMzdFYlJGdVZsUUs1bjMzNUI2dFhjVHlUWFI1RlM1Q0l2Q0JfRmpuRmkwcXNJMnY4MkFiWjNaREIwOW9VSjDSAcgBQVVfeXFMT1Qxc2ZKOGhZZDJuTGlYRHZvU1F6c2RpLUc5eTQ0VGdzZVFBSHQxSjdQTWs0UDdQUXd2bWVnUHZ5UXZPaDZCZ1lTRThET0JETVREZFhEU2s1NXl6NG94eGVhRE1wdV85ZFBoUF80dC11dV9uTFdTWkF3NDA2X3poeHVaWGFnOXQtVUhlLXlKVWE0TENSZUkzZllMb1VMZjA0OHd3THhwN0xYNnYxc3NLVzh6bUZBV1hoMzdWRzdtQlJ6eXNoY2o3dFg?oc=5",
+          "source": "NOLA.com",
+          "summary": "",
+          "published": "Dec 9, 2026 6:00 PM",
           "eyebrow": "Concerts + Music",
           "location": "",
           "calendar_url": ""
@@ -326,26 +346,6 @@
           "eyebrow": "Concerts + Music",
           "location": "",
           "calendar_url": ""
-        },
-        {
-          "title": "New Orleans Cigar Box Guitar Festival Celebrates the Art of Making Music From Almost Anything",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM3lGSGc1X2JpQ1BFWFpDRktlWk83WmVPbTdMYjNMeW9JQ29yTHZUVlRsS3lKNG40ZG5uY2FrMTZxRFNLalhhM0dmYUZwSEhJbXBmNFUxYVdwSEliUzc0aGRGRmEwV2tRakZ3X1hyZkVNUWFTZjVkUGdzc3FEeUYtdHRmLWk0QS1XaXdnTFhpRC1TZTFVaVh1WjdZX2I3eklnS1FKODUxXy1ocUJWWDJEbXljUjg2dDI5RnpsRlRVQWRCMU05aXJmT0NYMmNHWTJW?oc=5",
-          "source": "That Eric Alper",
-          "summary": "",
-          "published": "Dec 3, 2026 7:16 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans Jazz Museum to host ninth annual Improvisations Gala",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQXzFnaWhFcTV4WHpBdFdsNWVHT29IQXEteU9rcURQcUQtam1NMjhzLVhDdFg4S18xc0dtNVZWMlRiZzl2Q3l5QktDOFVfajl0dGRKUk1hQ0I2aW40NGttaTdDWHRiLTRrX2N6UEV3TkJuVkVDck91c05wbUg5ZW9Sc3k4WWppenlDc1dzRFlrcjBFdlNUTEZRQmw3eEZWb3NySi04WEprQldOeEp5S1hpam5nOXVfN3llWDNPU040ajN1NEM1X2Nuc1dNS1lNWTZqMUxHTGFpN2RsRHh2djZMRUp0cGM0aW9RNWlCOVl3?oc=5",
-          "source": "wwltv.com",
-          "summary": "",
-          "published": "Dec 3, 2026 3:19 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
         }
       ]
     },
@@ -366,114 +366,114 @@
           "calendar_url": ""
         },
         {
-          "title": "Naomie April & the Nocturnes",
-          "url": "https://www.wwoz.org/events/1418796",
+          "title": "Big Joe Kennedy",
+          "url": "https://www.wwoz.org/events/1418801",
           "source": "WWOZ Livewire",
           "summary": "21st Amendment. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 8:00pm",
+          "published": "Thursday, December 10 at 3:00pm",
           "eyebrow": "Event",
           "location": "21st Amendment",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Naomie+April+%26+the+Nocturnes&dates=20261209T200000%2F20261209T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1418796&location=21st+Amendment"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Big+Joe+Kennedy&dates=20261210T150000%2F20261210T170000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1418801&location=21st+Amendment"
         },
         {
-          "title": "Quimbo Quimbumbia",
-          "url": "https://www.wwoz.org/events/1423231",
+          "title": "Marty Peters & The Party Meters",
+          "url": "https://www.wwoz.org/events/1418811",
+          "source": "WWOZ Livewire",
+          "summary": "21st Amendment. Tap through for the full listing and latest schedule details.",
+          "published": "Thursday, December 10 at 8:00pm",
+          "eyebrow": "Event",
+          "location": "21st Amendment",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Marty+Peters+%26+The+Party+Meters&dates=20261210T200000%2F20261210T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1418811&location=21st+Amendment"
+        },
+        {
+          "title": "Richard Rourke & the Easy",
+          "url": "https://www.wwoz.org/events/1423241",
           "source": "WWOZ Livewire",
           "summary": "30/90. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 6:00pm",
+          "published": "Thursday, December 10 at 6:00pm",
           "eyebrow": "Event",
           "location": "30/90",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quimbo+Quimbumbia&dates=20261209T180000%2F20261209T200000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423231&location=30%2F90"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Richard+Rourke+%26+the+Easy&dates=20261210T180000%2F20261210T200000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423241&location=30%2F90"
         },
         {
-          "title": "The Magicians",
-          "url": "https://www.wwoz.org/events/1423236",
+          "title": "Xcitement",
+          "url": "https://www.wwoz.org/events/1423246",
           "source": "WWOZ Livewire",
           "summary": "30/90. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 9:00pm",
+          "published": "Thursday, December 10 at 9:00pm",
           "eyebrow": "Event",
           "location": "30/90",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Magicians&dates=20261209T210000%2F20261209T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423236&location=30%2F90"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Xcitement&dates=20261210T210000%2F20261210T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423246&location=30%2F90"
         },
         {
-          "title": "Jacky Blaire & The Hot Biscuits",
-          "url": "https://www.wwoz.org/events/1422351",
+          "title": "Jon Roniger",
+          "url": "https://www.wwoz.org/events/1421251",
+          "source": "WWOZ Livewire",
+          "summary": "4141 NOLA. Tap through for the full listing and latest schedule details.",
+          "published": "Thursday, December 10 at 6:30pm",
+          "eyebrow": "Event",
+          "location": "4141 NOLA",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jon+Roniger&dates=20261210T183000%2F20261210T203000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1421251&location=4141+NOLA"
+        },
+        {
+          "title": "Light It Up 2026 ft. Waldorf Middle School Orchestras + Tonya Boyd-Cannon's Youth Choir",
+          "url": "https://www.wwoz.org/events/1423216",
+          "source": "WWOZ Livewire",
+          "summary": "Andr\u00e9 Cailloux Center. Tap through for the full listing and latest schedule details.",
+          "published": "Thursday, December 10 at 6:00pm",
+          "eyebrow": "Event",
+          "location": "Andr\u00e9 Cailloux Center",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Light+It+Up+2026+ft.+Waldorf+Middle+School+Orchestras+%2B+Tonya+Boyd-Cannon%27s+Youth+Choir&dates=20261210T180000%2F20261210T200000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423216&location=Andr%C3%A9+Cailloux+Center"
+        },
+        {
+          "title": "Johnny Mastro Blues",
+          "url": "https://www.wwoz.org/events/1412706",
+          "source": "WWOZ Livewire",
+          "summary": "Apple Barrel. Tap through for the full listing and latest schedule details.",
+          "published": "Thursday, December 10 at 10:30pm",
+          "eyebrow": "Event",
+          "location": "Apple Barrel",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Johnny+Mastro+Blues&dates=20261210T223000%2F20261211T003000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1412706&location=Apple+Barrel"
+        },
+        {
+          "title": "J.J. & the A-Ok's",
+          "url": "https://www.wwoz.org/events/1422631",
           "source": "WWOZ Livewire",
           "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 12:00pm",
+          "published": "Thursday, December 10 at 12:00pm",
           "eyebrow": "Event",
           "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jacky+Blaire+%26+The+Hot+Biscuits&dates=20261209T120000%2F20261209T140000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422351&location=Bamboula%27s"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=J.J.+%26+the+A-Ok%27s&dates=20261210T120000%2F20261210T140000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422631&location=Bamboula%27s"
         },
         {
-          "title": "Swingin' with John Saavedra",
-          "url": "https://www.wwoz.org/events/1422371",
+          "title": "Cristina Kaminis & The Mix",
+          "url": "https://www.wwoz.org/events/1422416",
           "source": "WWOZ Livewire",
           "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 4:30pm",
+          "published": "Thursday, December 10 at 4:30pm",
           "eyebrow": "Event",
           "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Swingin%27+with+John+Saavedra&dates=20261209T163000%2F20261209T183000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422371&location=Bamboula%27s"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cristina+Kaminis+%26+The+Mix&dates=20261210T163000%2F20261210T183000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422416&location=Bamboula%27s"
         },
         {
-          "title": "The Jelly Roll Stompers",
-          "url": "https://www.wwoz.org/events/1422391",
+          "title": "Wolfe Johns Band",
+          "url": "https://www.wwoz.org/events/1422401",
           "source": "WWOZ Livewire",
           "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 9:00pm",
+          "published": "Thursday, December 10 at 9:00pm",
           "eyebrow": "Event",
           "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Jelly+Roll+Stompers&dates=20261209T210000%2F20261209T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422391&location=Bamboula%27s"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wolfe+Johns+Band&dates=20261210T210000%2F20261210T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422401&location=Bamboula%27s"
         },
         {
-          "title": "STUMPIFIED: Variety Show & Raffle Fundraiser Hosted by Z.W.Mohr ft. G.S.Dowell Acoustic & More!",
-          "url": "https://www.wwoz.org/events/1422941",
+          "title": "PhotoNola Art Opening ft. DJ Jumpcut",
+          "url": "https://www.wwoz.org/events/1423161",
           "source": "WWOZ Livewire",
           "summary": "Bar Redux. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 8:00pm",
+          "published": "Thursday, December 10 at 8:00pm",
           "eyebrow": "Event",
           "location": "Bar Redux",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=STUMPIFIED%3A+Variety+Show+%26+Raffle+Fundraiser+Hosted+by+Z.W.Mohr+ft.+G.S.Dowell+Acoustic+%26+More%21&dates=20261209T200000%2F20261209T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422941&location=Bar+Redux"
-        },
-        {
-          "title": "Firm Roots ft. Peter Harris,The Groovemaster, Derek Douget, and Dwight Fitch Jr.",
-          "url": "https://www.wwoz.org/events/1418036",
-          "source": "WWOZ Livewire",
-          "summary": "Bayou Bar at the Pontchartrain. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 8:00pm",
-          "eyebrow": "Event",
-          "location": "Bayou Bar at the Pontchartrain",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Firm+Roots+ft.+Peter+Harris%2CThe+Groovemaster%2C+Derek+Douget%2C+and+Dwight+Fitch+Jr.&dates=20261209T200000%2F20261209T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1418036&location=Bayou+Bar+at+the+Pontchartrain"
-        },
-        {
-          "title": "Firm Roots ft. Peter Harris,The Groovemaster, Derek Douget, and Dwight Fitch Jr.",
-          "url": "https://www.wwoz.org/events/1418031",
-          "source": "WWOZ Livewire",
-          "summary": "Bayou Bar at the Pontchartrain. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 10:00pm",
-          "eyebrow": "Event",
-          "location": "Bayou Bar at the Pontchartrain",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Firm+Roots+ft.+Peter+Harris%2CThe+Groovemaster%2C+Derek+Douget%2C+and+Dwight+Fitch+Jr.&dates=20261209T220000%2F20261210T000000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1418031&location=Bayou+Bar+at+the+Pontchartrain"
-        },
-        {
-          "title": "Sari Jordan & Friends",
-          "url": "https://www.wwoz.org/events/1417481",
-          "source": "WWOZ Livewire",
-          "summary": "BJ's Lounge. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 9:00pm",
-          "eyebrow": "Event",
-          "location": "BJ's Lounge",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sari+Jordan+%26+Friends&dates=20261209T210000%2F20261209T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1417481&location=BJ%27s+Lounge"
-        },
-        {
-          "title": "New Breed Brass Band",
-          "url": "https://www.wwoz.org/events/1417331",
-          "source": "WWOZ Livewire",
-          "summary": "Blue Nile. Tap through for the full listing and latest schedule details.",
-          "published": "Wednesday, December 9 at 9:00pm",
-          "eyebrow": "Event",
-          "location": "Blue Nile",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=New+Breed+Brass+Band&dates=20261209T210000%2F20261209T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1417331&location=Blue+Nile"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=PhotoNola+Art+Opening+ft.+DJ+Jumpcut&dates=20261210T200000%2F20261210T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423161&location=Bar+Redux"
         }
       ]
     }
