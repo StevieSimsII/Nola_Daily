@@ -1,41 +1,32 @@
 {
-  "generated_at": "2026-12-19T09:22:43.115570-06:00",
-  "generated_label": "Dec 19, 2026 at 9:22 AM CT",
-  "lead": "A calm daily scan of New Orleans with 36 fresh links across news, dining, entertainment, music, and 12 event picks, plus the latest local forecast.",
+  "generated_at": "2026-12-20T09:34:53.772421-06:00",
+  "generated_label": "Dec 20, 2026 at 9:34 AM CT",
+  "lead": "A calm daily scan of New Orleans with 12 fresh links across news, dining, entertainment, music, and 12 event picks, plus the latest local forecast.",
   "current_forecast": {
     "name": "Today",
-    "temperature": 54,
+    "temperature": 59,
     "temperature_unit": "F",
-    "short_forecast": "Partly Sunny",
-    "detailed_forecast": "Partly sunny. High near 54, with temperatures falling to around 52 in the afternoon. Northeast wind 0 to 10 mph.",
-    "wind_speed": "0 to 10 mph",
-    "wind_direction": "NE"
+    "short_forecast": "Mostly Cloudy",
+    "detailed_forecast": "Mostly cloudy. High near 59, with temperatures falling to around 57 in the afternoon. East wind 0 to 5 mph.",
+    "wind_speed": "0 to 5 mph",
+    "wind_direction": "E"
   },
   "seven_day_forecast": [
     {
       "name": "Today",
-      "temperature": 54,
-      "temperature_unit": "F",
-      "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny. High near 54, with temperatures falling to around 52 in the afternoon. Northeast wind 0 to 10 mph.",
-      "wind_speed": "0 to 10 mph",
-      "wind_direction": "NE"
-    },
-    {
-      "name": "Sunday",
       "temperature": 59,
       "temperature_unit": "F",
       "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy. High near 59, with temperatures falling to around 57 in the afternoon. East wind around 5 mph.",
-      "wind_speed": "5 mph",
+      "detailed_forecast": "Mostly cloudy. High near 59, with temperatures falling to around 57 in the afternoon. East wind 0 to 5 mph.",
+      "wind_speed": "0 to 5 mph",
       "wind_direction": "E"
     },
     {
       "name": "Monday",
       "temperature": 66,
       "temperature_unit": "F",
-      "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny, with a high near 66. East wind 5 to 10 mph.",
+      "short_forecast": "Mostly Cloudy",
+      "detailed_forecast": "Mostly cloudy. High near 66, with temperatures falling to around 63 in the afternoon. East wind 5 to 10 mph.",
       "wind_speed": "5 to 10 mph",
       "wind_direction": "E"
     },
@@ -43,8 +34,8 @@
       "name": "Tuesday",
       "temperature": 72,
       "temperature_unit": "F",
-      "short_forecast": "Showers And Thunderstorms",
-      "detailed_forecast": "Rain showers likely before noon, then showers and thunderstorms. Partly sunny, with a high near 72. Southeast wind around 10 mph. Chance of precipitation is 80%.",
+      "short_forecast": "Rain Showers",
+      "detailed_forecast": "Rain showers. Partly sunny, with a high near 72. Southeast wind around 10 mph. Chance of precipitation is 80%.",
       "wind_speed": "10 mph",
       "wind_direction": "SE"
     },
@@ -53,27 +44,36 @@
       "temperature": 71,
       "temperature_unit": "F",
       "short_forecast": "Showers And Thunderstorms",
-      "detailed_forecast": "Showers and thunderstorms. Mostly cloudy, with a high near 71. Southwest wind around 10 mph, with gusts as high as 25 mph.",
+      "detailed_forecast": "Showers and thunderstorms. Partly sunny, with a high near 71. West wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 80%.",
       "wind_speed": "10 mph",
-      "wind_direction": "SW"
+      "wind_direction": "W"
     },
     {
       "name": "Thursday",
       "temperature": 50,
       "temperature_unit": "F",
-      "short_forecast": "Chance Rain Showers",
-      "detailed_forecast": "A chance of rain showers. Mostly cloudy, with a high near 50. Northwest wind 10 to 15 mph, with gusts as high as 30 mph.",
+      "short_forecast": "Partly Sunny",
+      "detailed_forecast": "Partly sunny, with a high near 50. Northwest wind 10 to 15 mph, with gusts as high as 35 mph.",
       "wind_speed": "10 to 15 mph",
       "wind_direction": "NW"
     },
     {
       "name": "Christmas Day",
-      "temperature": 50,
+      "temperature": 53,
+      "temperature_unit": "F",
+      "short_forecast": "Sunny",
+      "detailed_forecast": "Sunny, with a high near 53. Northeast wind 0 to 5 mph.",
+      "wind_speed": "0 to 5 mph",
+      "wind_direction": "NE"
+    },
+    {
+      "name": "Saturday",
+      "temperature": 61,
       "temperature_unit": "F",
       "short_forecast": "Mostly Sunny",
-      "detailed_forecast": "Mostly sunny, with a high near 50. Northwest wind around 5 mph.",
+      "detailed_forecast": "Mostly sunny, with a high near 61. Southeast wind around 5 mph.",
       "wind_speed": "5 mph",
-      "wind_direction": "NW"
+      "wind_direction": "SE"
     }
   ],
   "sections": [
@@ -82,272 +82,28 @@
       "slug": "city-news",
       "description": "New Orleans city government, neighborhoods, public life, and major local developments.",
       "empty_message": "No fresh headlines were available for this category during the latest run.",
-      "items": [
-        {
-          "title": "New Orleans\u2019 eviction prevention program faces service cuts without full funding",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGhiZENuTWpOWHNGNmU0dTc4Qm5ZSHVfVXVyNFlGNERacW4zYXE0b2tWRXR6ODVxdnlUNExlNkJCaFNuTkNuQVdhUlpkREJVdGZzTUNlRDdQMzd6ZFdrT1NjTXNWR0EzckNtQURwRmdBelRQdW1vUkNDemh6dVktMjZFU2p2N1UwNGEwQzB6TjBQdlJaZ1lQaTdsMnNvbGxjTmJXYkdVTXJPdEE0QW9oX1M0RHd6bzdxamk3M3ZwZG93QnZ5Ulk4TtIBzgFBVV95cUxNR1NiOVY1X0pkSXlfMUVsd3Y4YURjWHNjblV3dGVkOW50Y1lkRURRZHpwQ2UxdlYzenlVS2NXQkFMSEd2dnVGTTJWaTFsUGtFRjNSblRUUDMxUnhQbnN5a3Z4YnJyYnRZVFFiOWJDclpqVFNvNTJJaGR1ZmZ3QnZsMUNYYXR2a1VCRW5MbGVFcDVkR2VSclNIUU5pRHJnanJ4eE5UckI3d2Z3eTR3cFhKWG1hZjcteWN2MkRNazB1WjJPTGZKYmVxWWZ2dTdyQQ?oc=5",
-          "source": "NOLA.com",
-          "summary": "",
-          "published": "Dec 19, 2026 10:00 AM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans City Council passes regulation plan for proposed data centers",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVhVSG9taXM0WUxybHQ4ZFE4Nm93dDJsUGRUSnltNENjcWxlc2RvN3d1bzBrenZsMWlQZDl0NldVdHpkbC0wM0hlWVVzQW8wV3QtWXZlcmllbmRNMnZBSTczcENrV2tONzVBNXVnMm9IcHFySGxYbUF0aHpyMEs5MHhXUV9qSGpwRzZQbDR0c3g2MTZMeFE?oc=5",
-          "source": "WDSU",
-          "summary": "",
-          "published": "Dec 18, 2026 11:17 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "RTA commissioner who pushed to settle ex-relative's lawsuit quietly resigns",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcXR3aWd1Z0lEZ1ZHbVRHdXBmUE1HNW05ZnVNUVduanZ0VmJMNERHVjRKLVh2VTU5cTRWWlI3dHhvQUY4T3l4Tko5MFdWNTNHa2JucG42RXBaTW5EYko5Q3RRQnVaUXNSejc1MGNBdmZoZlp5QXpaUDkxTG5ia0wxZWIzNTQ3enFueHFRc0ZfNFE4OWJfMUhXd2hxZExRdEltQzdwdnZ4NDdvMS1QV25VX3pMYTJVczcyR1NSMUJPUGdCR2h1NDg3U3lOTl96VUEwZFZpZ1FSNHZGdWpqMkRDZ0NDNlJZNVdJS1Z0bDdYVkJkREdQTkYyeVpPQlpHUmctZWNWVXNB?oc=5",
-          "source": "WWLTV.com",
-          "summary": "",
-          "published": "Dec 18, 2026 10:45 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Local Leaders Look Past Parish Lines to 2027",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NcnVuTlF5OWZ6cWJycFZ0M2xHRDFTWklLS2NDdHVtLVVvMzQtZGFUMTZQNm1PQXdTVm1XeWJVWmUtOXQxSlZPbXE2TGRvRVl6Q0Q2cHFfeTBWaUlfTTR5dnZxTnBCZUloOVFoMmE2c2c2azVTem12Sm9iOA?oc=5",
-          "source": "Biz New Orleans",
-          "summary": "",
-          "published": "Dec 18, 2026 10:14 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans council to consider $35 million deal for Charity Hospital redevelopment",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFY1QmZjN3l6MlFteEdYSTBpLWl2ZFRTOEJ5ODYxOHR0Rk8zeWd3aVpUTFBmTkNuWjFqdi0tNllvcXVaRFg5M2xEMkhVWExPR3NpajVuNGFDUEFfUzBjTUdwRl9CX1h6end6T3ZOX1FEdHl2ZHVnX1QtRTdta3RjbXd2SURBQ3J4Uy0tSzR3?oc=5",
-          "source": "WDSU",
-          "summary": "",
-          "published": "Dec 18, 2026 7:16 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "City Council Regular Meeting Summary",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTE1KNDV0bTlkcGs3NGFlRVp0U3E0SkhQS2pWTnBfbXpWQlJuSEhQX3Q1Umd5a0l6WWxub1o1eTF5QzFPT0drUXU2eTVLd3BsRUJVdk1HZGduLXFYUTNHYk1WWXZSb2gyd0tsM0tUa2lEcWtjOTRBVFNYYi16aU8zSEJuOWR6dE4xMWplUlVR?oc=5",
-          "source": "New Orleans City Council (.gov)",
-          "summary": "",
-          "published": "Dec 18, 2026 4:46 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        }
-      ]
+      "items": []
     },
     {
       "title": "Restaurants",
       "slug": "restaurants",
       "description": "Restaurant openings, dining coverage, chef news, and standout food reporting around the city.",
       "empty_message": "No fresh headlines were available for this category during the latest run.",
-      "items": [
-        {
-          "title": "Lillie Lee Washington Obituary (2026) - New Orleans, LA - The Boyd Family Funeral Home",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkJkbi1OVFRXR1RRZ3hLTzBzdGdIYU5IZGh5SUo2WjVkSFB3ZmRaWmJXczFCcWZrRHg2UTBRblBXX0dpMnNRY2J3UllrUWNzZnkyRTFuODUyV0RUSWZJRHA2U3BqdzBXeS05bHF4YzRZQ0doQ0JyeE5GQ1JweHhsNEpKZWRQbms?oc=5",
-          "source": "Legacy | Obituary",
-          "summary": "",
-          "published": "Dec 19, 2026 7:22 AM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans Angel Tree Children Set to Receive Gifts; Friday Distribution Still Needed Volunteers",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0YtaUlBWXU2SmMtR1BfR2ZfajluNWxzeFpFa0o3UGx5SjhQRU9BdEpYSWFzTHA0Vm9DbF9yNGpxQjVXRi0ySjF0SGRXSDNCaEpIOFZDUnJ0bWNmUnNZRUxVQTNSTnFfUFdqZExpWWlvME1EelJCZUxQUnIwTE5MTHdpblVHcjlNejVScDR2a1kwVWJCVFFnQlVHRVJtUFVIUzFEYnJqcHhsVmV5cklJdlBKbTBEdWctbUtDbFJYbkJnZVNt?oc=5",
-          "source": "Hoodline",
-          "summary": "",
-          "published": "Dec 19, 2026 12:56 AM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Ova \"Duckie\" Domino Obituary (2026) - New Orleans, LA - The Boyd Family Funeral Home",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EdXZkZXlwRGFnY0hzd1FlQW5NbWdlQnE1ekRnRlpfZE1ua19QbEM5LU9kU2lsUFd2TXQwU05POUVLQzZmQzJUdjY0YjhFekZZdmlqNXV5bVBmUzY1U1pRVWxQbWRSeW9XYmJoX0wxMi1zVW9CM3RMTUJMY2tBZw?oc=5",
-          "source": "Legacy | Obituary",
-          "summary": "",
-          "published": "Dec 18, 2026 9:18 PM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "These 2 Louisiana restaurants make Southern Living's favorites for 2026",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORllyV2IzSDBzSl9TNWU0ZURJQ0xvSHh2U0Rud3hORDVkbWF4Q0VjazJXaGNmc285cnJaWm94d0pCZFltYUNxMVNBZjQ5dGhtZlhoZW5YcElHMTFpMktnNmxRbElIcjlBWDlMd2t0d3RicnBURXNSOEpDVXVBUnlrbThER2RaRDNjTndnMmJFcnZXV2VYSVZZQ0VZa1lIZl9kUW1kTzVEXzk2RDBRS0d5M04wQXk2RXJrVmhMekNfRkp1b1hBeklpMkxJMGtJbWJJRkJUY2RGNjVLR254MkpsM2EwbFc0eWFudW9HQ2ZCdGo2WmtKNThjVTJ5QnpMWEFBZ0I2ZHctTnp3VllCejE2aA?oc=5",
-          "source": "Shreveport Times",
-          "summary": "",
-          "published": "Dec 18, 2026 7:21 PM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Bywater restaurant moves to Metairie after a life-altering moment for New Orleans chef",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFJISGVxSW1TLW83UWZ0WGpWWkZxMkRGSE4tWG00WW5vcldsWF8yai1XQ3lKNTlZZC1Xd283VHhmdlpPYUpJZG5YenhvV1Q2ZXoxQjJ2SHJ4by1VZGJjTEtIX3BxNktGWFVtZjZwUmlxeUdkVWJROWN1Sm0wQ2g2OEVidS1ZUWE1cTgxTWRhYXhLeVBXMUZOOGx6WENkMGltLWVVTFlNLU14d3A4cVZCUHl5eWdVa2F1Y0UxVGhZcGZhd9IBxwFBVV95cUxPZU4tSkZXUnpWNEtsS3JHTFcxRENlVEFfMjk0c1Bpb3VqdkdhVDhSVkZFZUluV0k0N1hMU2NvZXQtalJuQ19yWkFVbFEyRVVDWlRlOHVOYTRmemhnZTliQm9uUXBEdU11ZVg2T1pPc3dqQUllMEpsd3VDTDhNSDliTG1fM0FVaDBZS0FZLURTVkdkekpsQjEwVmd1XzlCTzdvbXMtOHUwMTBsR2lidC1lTVBUbDZfa3F4Q09pbzIwNDRTcHk5Z0k0?oc=5",
-          "source": "NOLA.com",
-          "summary": "",
-          "published": "Dec 18, 2026 5:30 PM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Ayu Bakehouse, Dakar NOLA Announce Limited-Edition King Cake",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2oyOEo0R24xRlpJX2ViaXlUOWsyUmU0ZlpKRFBMYTNsMTJFcXZDNUJrM1NfUTRhQXJ6N2l4VHQ5cHNYWElPdGhDaUpGdVB4R0s2Z0xGUkhnTktuZGRZRVFjbkREYzh0elhlN2NDMWtTb0VkZkFjOW9pX1NaSTNLbEFmVnU5VTBNZnVVUkFjaGh4Q1E?oc=5",
-          "source": "New Orleans Magazine",
-          "summary": "",
-          "published": "Dec 18, 2026 1:30 AM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        }
-      ]
+      "items": []
     },
     {
       "title": "Entertainment",
       "slug": "entertainment",
       "description": "Arts, culture, nightlife, festivals, and local entertainment headlines.",
       "empty_message": "No fresh headlines were available for this category during the latest run.",
-      "items": [
-        {
-          "title": "The Daily Star Events - Kid Chocolate with Swingin\u2019 in New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjBpTmpFRTA1Ui1zVUtmdlJFZzM2TmJ3M253SFpiaGM3MEhCeEx4NURCcGE5RnB0VGFhQWFRWmxUV25GNUFScU84WW5TSVVhMHZiOGVPSVBhb2lDazNUSU5xaVV1b0U0bXFleExqejl1amllZTk2eHNLUmd6aE9EakxrZzMwTHpqamFVRnR5WlNkOV8wWVFONTQ4U0JjZzVRcnZkcGlzcUVoSUwwNXhmSktpOVpUUQ?oc=5",
-          "source": "hammondstar.com",
-          "summary": "",
-          "published": "Dec 19, 2026 4:56 AM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Leslie Jones to co-host Don Lemon's New Year's Eve broadcast in New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUTN4TndteW5PTlNNWGNJUmZWeWFBbUxFTFFhZUc5TVRLa1pyUkMtNGhCd2s2blN4T19XcldCakVvQXdBV185aDVLSTd0VVZ0bkFySDI2cGVKN1VOWEdmc3YxZlpVZjFHRGVPajNNUE96T0lfd0ZYVGhuUEtnS1JRV0V6NVlPZkdGd3FmVnR2bWNxOE5rODc1dGtxTGlHWjJFRXFsX0c1YkNPcEREb0gwYWNmcnhBdzJnT2dPLXYwdUVENkFQREdNWjlQTHVqczlFSnlDcnJqVQ?oc=5",
-          "source": "WWLTV.com",
-          "summary": "",
-          "published": "Dec 18, 2026 6:04 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Pete Seeger inspires generations at Jazz Fest",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2F4WUdkX0diZERPOEdwWkgxYk80WENObk55QlpSbUpuUTZFR0pXc0g5MlRZaDRrbDc5Sk0xVDk0UnZ6bWRjYVpWNVpvREtNQ3Y2TDJqUWFybl9Fb01tNDJjQ3M1MnVDbVJSUU5BcmxxUVhIU1BpMDZaNWtjTGVwaVpJdEk4djFwMVh4clFKWXcxWWc?oc=5",
-          "source": "CNN",
-          "summary": "",
-          "published": "Dec 17, 2026 11:50 AM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans retires traditional fleur-de-lis drop, plans new way to ring in the New Year",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUHJaakdJODlDZDFDZHo2dmc1VXJpd0I4YzFpNUV1ZkQwc2gweExEeUhMclBPVDl6UGg1WWJfYVJkOThNY0RlcnNjZEJ2UnU2cld4dzZKODZ5czZVaTRrMXFZbzhpM19Tc3BzYTZiZE9CRlVBTk9wS1JwZDI5QzNDc0RxSHdRYnZHR3h3UFNabEw5eTFKb3NVVDBoNEFUOTk1cl9SZ3llMDlZMDZwUnlNNjM1bFRVZlR4Q0kxWE0xUFpmWjJZaGt2bmIyb2lsQ2k4NTE4YVA1MHFTRmVFck5OMU82c0x3VjZzM3VZNEF0WnYzTDdMU2ppRmg0QjB1YjNjZy05Mg?oc=5",
-          "source": "WWLTV.com",
-          "summary": "",
-          "published": "Dec 17, 2026 4:40 AM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Sources: Big changes possible for New Orleans' New Year's Eve celebration. What we know",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1I3MnR4bENiOENyVWUtUHlGMEF4bVltLURpbF95Y2ZWYWoyZEFmbGFTM3lRYjdYLXV3V0NnX2FvVHI5NkRPemdYN2xsM1hlOTNMbXE0b3ZKMTNNMDFVcHZSb0dlNWY0SlFMbXBxazNYbzFra0UxQjhvdUl4ZGZ2cWNGVjBaSnJteVBoaS02OHBYcEk?oc=5",
-          "source": "WDSU",
-          "summary": "",
-          "published": "Dec 16, 2026 7:54 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Year's Eve in New Orleans: Parties, family events planned for 2027",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNS3ZjRUV4TjNHVTdyc3NLd2lLUmtwZl9vd3dyeDBadjlPT3IxbVU5OEVRT3BlTHhnWkpPN29WUlphYzVLZGZicE1jZFEtc21IclpYYTJ6R0xRSTExVUpQQzV3NVp1NDhjWWhjWWdXa3VmYmE5TlZPejZlQl9qX01FaEUtN0Z3V0JoZnNjQ1hPRElnc0dSMkFwZmVEVF8tZWh5Z0JRSVV6WVRsaXozYUc4dHVxRmprUzJtN0Q3WWhwSFpPSmduNUdjUHkyUlRlNkF4a19pNjhhNmpYT0NwR2JSTHhkMzItZGUyMTVTSGN6NUczbUF0LXJWR0Z3STlxTWxfbWw4WHBKR3ZQM3IxNjN6dmhoTU9JbGk3Z0J5cE1BbnpqN2owcDZYTC03Q2RTdEZQTDVYRVpkQ1c3ODZtc2oxTkItNkhKMnJpUUE?oc=5",
-          "source": "WWLTV.com",
-          "summary": "",
-          "published": "Dec 16, 2026 6:25 PM",
-          "eyebrow": "Entertainment",
-          "location": "",
-          "calendar_url": ""
-        }
-      ]
+      "items": []
     },
     {
       "title": "Concerts + Music",
       "slug": "music",
       "description": "Live music headlines, concert coverage, and stories tied to New Orleans stages and performers.",
       "empty_message": "No fresh headlines were available for this category during the latest run.",
-      "items": [
-        {
-          "title": "The Daily Star Events - Kid Chocolate with Swingin\u2019 in New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjBpTmpFRTA1Ui1zVUtmdlJFZzM2TmJ3M253SFpiaGM3MEhCeEx4NURCcGE5RnB0VGFhQWFRWmxUV25GNUFScU84WW5TSVVhMHZiOGVPSVBhb2lDazNUSU5xaVV1b0U0bXFleExqejl1amllZTk2eHNLUmd6aE9EakxrZzMwTHpqamFVRnR5WlNkOV8wWVFONTQ4U0JjZzVRcnZkcGlzcUVoSUwwNXhmSktpOVpUUQ?oc=5",
-          "source": "hammondstar.com",
-          "summary": "",
-          "published": "Dec 19, 2026 4:56 AM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Burgamy-Hancock New Originators Recapture Early New Orleans Jazz on DOWN IN HONKY TONK TOWN",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ0NZSEw2YlJyd1hzcXUzQUREQ0FCd2k2VUNXRi03QVBqa1NSdkxZQVRqZWxjYi0xdUlZaVREenBEbUVyN1Q0Y1V2RWQ0YjU5NjBqSXh5bjFJdkV5alZpeVNpQjhKLWFjS0FuVm1iZ0ZxbUtkWEY4RGZnc2xUbUFQNW9qR09VSkVVU25PWmY3b3dNWXdyN1RUTDVwaU9saWdCQVIzemZiZ0lJbkxvZnFUMWdjT25jQTRCaVdtbUVGMWwtTTFmaDVIbnVDYUdyUzlGOGNZRkl0SkZrZjhC?oc=5",
-          "source": "BroadwayWorld",
-          "summary": "",
-          "published": "Dec 18, 2026 7:09 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Santa is bringing lots of live music to New Orleans for Christmas 2026. Here\u2019s the lineup.",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWxhUmZSS01Hek5rSWFxQXlWZ093cXFfRUdFVi1zYzlwbWpjVmpLNGI3SzBJWDV1NUl1Skd5QTdDR0IyWmpteUQ1dW9RRXpLZmVDM195WHAyQkU1RmxCU241QjllRkRvaTRvOHhnN0ZaVEF0Zm02Vi1GdllUR1VGM3FYNWVjRW5DREpaVGtpcUNwOHk5RTh3OXlaUVAxZE5zRG5xSHVtYkdHM01ZZEY4ZHJMeEtxMTDSAbwBQVVfeXFMTS1YZHVtOEhkMU9SSk1naGZtc1Fua1FkRlV4WUdfMTN0aktobUlwNk83aVNOcDBJU21FMUVnaWFLWHNNNExfQkktZkc0U0NFWTU1cEhmSGY4YWFBY0hMYklNc3d6WjFmZ1VBOXNuNDVELXJDSjFGaG1ZeEwxZzBWRlNtOC1SLUdjTG1kMGZSY2dfdXVhZk1aLUF3TkxWNGZoVDhwMGFJeVJoMjZQeERERDBKMHNZUzQ5eGE5a1Y?oc=5",
-          "source": "NOLA.com",
-          "summary": "",
-          "published": "Dec 17, 2026 4:30 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans Pelicans Owner Gayle Benson Threatens To Move Team To Louisville Without Investment In Arena",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTVPRzAtZWl0OWJXb3dENlVjNnk4ZjFqbWlXdzZoalN0Vi04a280Ul93eEFtTzRGckhhdU5VNWQ3VGl2UDhtWGt2YjRsSWN2Z3FqOGFYRHE1Ynh1X3BCNXdDYmVzMkh2Z0J1SGJ0Q0NnVE9UYmRJcnVMRDByeXZTVm1ZNmpfdw?oc=5",
-          "source": "BroBible",
-          "summary": "",
-          "published": "Dec 17, 2026 2:36 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Cozy book swap, Christmas gatherings and more events around New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlZrWmwxcXlvbHVwOG1FOWl6UXQyZDZ2d1FIN3cxYmJwSzVXWUdoamVsek9Wcks4WTdvek54MXNQYTV3c2xLVkJrN1pvcEp5MzlLLUpETXYxb1h2RjdzSW9TeG5jT01LZzRrM3Jvem1INTk0UVlFUjhFdDlyOTFaZzVJTzhnNlpBcGVIUE5HRkNwQWN6cF9Hd3BCVDR4d0xEa2dUYjNhTlBYZzNGbUdtY1dRN0dKN2Z1dXU0dHRIWmhtNTjSAcgBQVVfeXFMTzloWFdObDhSenF4ZkZPYTVhUFlZY3BZX3ZzZVhFNXk0YjZ5Wk53SlJVb08tOHZMVkZkTW1LOU00TGVfb0RmSXB1Qi03WjJEbVF4aVV2V1V1LXFNbXdib19WZVRCbHo4blhldmE3OUxrTWF6UkxZa2Z0WWJlWlNONk1EdWFiSlNyYkJEQ1JQN3lOamVvLWV3Wmh4YlhaNXotUlNRU0ZlSVFsMFI3c2dOQjdMQjhiRTY0VG9wOWR0UzdpM1Z0S2QtcGk?oc=5",
-          "source": "NOLA.com",
-          "summary": "",
-          "published": "Dec 16, 2026 6:00 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Michael Doucet and BeauSoleil Bring Louisiana\u2019s Musical Heritage to New Orleans",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHNORy1BeTg5YzlxR05HZWViNEtXMXVHQmNBa0JNbXNLYWVub1FvWW9kTVp4ZmRjdWE2cmJBdjR4U1RCYm1UNnloNFNKc0tKWk1yUlhjLXkwOEQyWVk1dDNIMlBfRGFaVERVTlB5NlpqeEVDNC1RRzBNc1RycVJiLW1Va3k2Z3d5RlpZeS1TVmtQTUNXdjFpYnMweFNpbFpPUGRQVGh6N1lIU01I?oc=5",
-          "source": "OffBeat Magazine",
-          "summary": "",
-          "published": "Dec 16, 2026 3:26 AM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        }
-      ]
+      "items": []
     },
     {
       "title": "Upcoming Events",
@@ -366,117 +122,122 @@
           "calendar_url": ""
         },
         {
-          "title": "Nat & The Last Calls",
-          "url": "https://www.wwoz.org/events/1423356",
+          "title": "Naomie April & the Nocturnes",
+          "url": "https://www.wwoz.org/events/1418876",
+          "source": "WWOZ Livewire",
+          "summary": "21st Amendment. Tap through for the full listing and latest schedule details.",
+          "published": "Sunday, December 20 at 3:00pm",
+          "eyebrow": "Event",
+          "location": "21st Amendment",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Naomie+April+%26+the+Nocturnes&dates=20261220T150000%2F20261220T170000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1418876&location=21st+Amendment"
+        },
+        {
+          "title": "Big Mike & The R&B Kings",
+          "url": "https://www.wwoz.org/events/1418881",
+          "source": "WWOZ Livewire",
+          "summary": "21st Amendment. Tap through for the full listing and latest schedule details.",
+          "published": "Sunday, December 20 at 8:00pm",
+          "eyebrow": "Event",
+          "location": "21st Amendment",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Big+Mike+%26+The+R%26B+Kings&dates=20261220T200000%2F20261220T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1418881&location=21st+Amendment"
+        },
+        {
+          "title": "The Hoz Effect",
+          "url": "https://www.wwoz.org/events/1423491",
           "source": "WWOZ Livewire",
           "summary": "30/90. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 2:00pm",
+          "published": "Sunday, December 20 at 3:00pm",
           "eyebrow": "Event",
           "location": "30/90",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nat+%26+The+Last+Calls&dates=20261219T140000%2F20261219T160000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423356&location=30%2F90"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Hoz+Effect&dates=20261220T150000%2F20261220T170000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423491&location=30%2F90"
         },
         {
-          "title": "Organami",
-          "url": "https://www.wwoz.org/events/1423431",
+          "title": "Andre Lovett",
+          "url": "https://www.wwoz.org/events/1423386",
           "source": "WWOZ Livewire",
           "summary": "30/90. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 5:00pm",
+          "published": "Sunday, December 20 at 6:00pm",
           "eyebrow": "Event",
           "location": "30/90",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Organami&dates=20261219T170000%2F20261219T190000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423431&location=30%2F90"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Andre+Lovett&dates=20261220T180000%2F20261220T200000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423386&location=30%2F90"
         },
         {
-          "title": "Tyler Kinchen & the Right Pieces",
-          "url": "https://www.wwoz.org/events/1423436",
+          "title": "Manic Mixtape",
+          "url": "https://www.wwoz.org/events/1423291",
           "source": "WWOZ Livewire",
           "summary": "30/90. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 8:00pm",
+          "published": "Sunday, December 20 at 9:00pm",
           "eyebrow": "Event",
           "location": "30/90",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tyler+Kinchen+%26+the+Right+Pieces&dates=20261219T200000%2F20261219T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423436&location=30%2F90"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Manic+Mixtape&dates=20261220T210000%2F20261220T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423291&location=30%2F90"
         },
         {
-          "title": "The Kazzettes",
-          "url": "https://www.wwoz.org/events/1423401",
+          "title": "Sunday Swing with The Old Growth Jazz Band",
+          "url": "https://www.wwoz.org/events/1420031",
           "source": "WWOZ Livewire",
-          "summary": "30/90. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 11:00pm",
+          "summary": "AllWays Lounge. Tap through for the full listing and latest schedule details.",
+          "published": "Sunday, December 20 at 8:00pm",
           "eyebrow": "Event",
-          "location": "30/90",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Kazzettes&dates=20261219T230000%2F20261220T010000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423401&location=30%2F90"
+          "location": "AllWays Lounge",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sunday+Swing+with+The+Old+Growth+Jazz+Band&dates=20261220T200000%2F20261220T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1420031&location=AllWays+Lounge"
         },
         {
-          "title": "Aaron Levinson & Friends",
-          "url": "https://www.wwoz.org/events/1422516",
-          "source": "WWOZ Livewire",
-          "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 11:00am",
-          "eyebrow": "Event",
-          "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aaron+Levinson+%26+Friends&dates=20261219T110000%2F20261219T130000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422516&location=Bamboula%27s"
-        },
-        {
-          "title": "James McClaskey & The Rhythm Band",
-          "url": "https://www.wwoz.org/events/1422531",
+          "title": "The Jay Dufour Band",
+          "url": "https://www.wwoz.org/events/1422566",
           "source": "WWOZ Livewire",
           "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 2:15pm",
+          "published": "Sunday, December 20 at 11:00am",
           "eyebrow": "Event",
           "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=James+McClaskey+%26+The+Rhythm+Band&dates=20261219T141500%2F20261219T161500&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422531&location=Bamboula%27s"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Jay+Dufour+Band&dates=20261220T110000%2F20261220T130000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422566&location=Bamboula%27s"
         },
         {
-          "title": "Johnny Mastro Blues",
-          "url": "https://www.wwoz.org/events/1412741",
+          "title": "The Laura Doyle Quartet",
+          "url": "https://www.wwoz.org/events/1422581",
           "source": "WWOZ Livewire",
           "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 6:30pm",
+          "published": "Sunday, December 20 at 1:30pm",
           "eyebrow": "Event",
           "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Johnny+Mastro+Blues&dates=20261219T183000%2F20261219T203000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1412741&location=Bamboula%27s"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Laura+Doyle+Quartet&dates=20261220T133000%2F20261220T153000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422581&location=Bamboula%27s"
         },
         {
-          "title": "Sierra Green",
-          "url": "https://www.wwoz.org/events/1422551",
+          "title": "Midnight Brawlers",
+          "url": "https://www.wwoz.org/events/1422596",
           "source": "WWOZ Livewire",
           "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 10:00pm",
+          "published": "Sunday, December 20 at 5:30pm",
           "eyebrow": "Event",
           "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sierra+Green&dates=20261219T220000%2F20261220T000000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422551&location=Bamboula%27s"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Midnight+Brawlers&dates=20261220T173000%2F20261220T193000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422596&location=Bamboula%27s"
         },
         {
-          "title": "Holiday Art Market with DJs Johnny Vista & Jumpcut",
-          "url": "https://www.wwoz.org/events/1423191",
+          "title": "The Kat Kiley Experience",
+          "url": "https://www.wwoz.org/events/1422501",
+          "source": "WWOZ Livewire",
+          "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
+          "published": "Sunday, December 20 at 9:00pm",
+          "eyebrow": "Event",
+          "location": "Bamboula's",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Kat+Kiley+Experience&dates=20261220T210000%2F20261220T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1422501&location=Bamboula%27s"
+        },
+        {
+          "title": "Holiday Party with DJ Jumpcut",
+          "url": "https://www.wwoz.org/events/1423196",
           "source": "WWOZ Livewire",
           "summary": "Bar Redux. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 9:00pm",
+          "published": "Sunday, December 20 at 8:00pm",
           "eyebrow": "Event",
           "location": "Bar Redux",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Holiday+Art+Market+with+DJs+Johnny+Vista+%26+Jumpcut&dates=20261219T210000%2F20261219T230000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423191&location=Bar+Redux"
-        },
-        {
-          "title": "Jordan Anderson",
-          "url": "https://www.wwoz.org/events/1420491",
-          "source": "WWOZ Livewire",
-          "summary": "Bayou Bar at the Pontchartrain. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 8:00pm",
-          "eyebrow": "Event",
-          "location": "Bayou Bar at the Pontchartrain",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jordan+Anderson&dates=20261219T200000%2F20261219T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1420491&location=Bayou+Bar+at+the+Pontchartrain"
-        },
-        {
-          "title": "Jordan Anderson",
-          "url": "https://www.wwoz.org/events/1420496",
-          "source": "WWOZ Livewire",
-          "summary": "Bayou Bar at the Pontchartrain. Tap through for the full listing and latest schedule details.",
-          "published": "Saturday, December 19 at 10:00pm",
-          "eyebrow": "Event",
-          "location": "Bayou Bar at the Pontchartrain",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jordan+Anderson&dates=20261219T220000%2F20261220T000000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1420496&location=Bayou+Bar+at+the+Pontchartrain"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Holiday+Party+with+DJ+Jumpcut&dates=20261220T200000%2F20261220T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1423196&location=Bar+Redux"
         }
       ]
     }
   ],
-  "source_notes": []
+  "source_notes": [
+    "City News: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=New+Orleans+city+news+OR+New+Orleans+mayor+OR+New+Orleans+council&hl=en-US&gl=US&ceid=US:en",
+    "Restaurants: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=New+Orleans+restaurants+OR+New+Orleans+dining+OR+New+Orleans+chef&hl=en-US&gl=US&ceid=US:en",
+    "Entertainment: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=New+Orleans+entertainment+OR+New+Orleans+arts+OR+New+Orleans+festivals&hl=en-US&gl=US&ceid=US:en",
+    "Concerts + Music: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=New+Orleans+concert+OR+New+Orleans+live+music+OR+New+Orleans+jazz+show&hl=en-US&gl=US&ceid=US:en"
+  ]
 }
