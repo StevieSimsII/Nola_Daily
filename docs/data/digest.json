@@ -1,79 +1,79 @@
 {
-  "generated_at": "2027-01-01T11:56:56.184174-06:00",
-  "generated_label": "Jan 1, 2027 at 11:56 AM CT",
+  "generated_at": "2027-01-02T10:46:48.644294-06:00",
+  "generated_label": "Jan 2, 2027 at 10:46 AM CT",
   "lead": "A calm daily scan of New Orleans with 36 fresh links across news, dining, entertainment, music, and 12 event picks, plus the latest local forecast.",
   "current_forecast": {
-    "name": "New Year's Day",
-    "temperature": 68,
+    "name": "Today",
+    "temperature": 71,
     "temperature_unit": "F",
-    "short_forecast": "Mostly Sunny",
-    "detailed_forecast": "Mostly sunny. High near 68, with temperatures falling to around 65 in the afternoon. South wind around 5 mph.",
-    "wind_speed": "5 mph",
-    "wind_direction": "S"
+    "short_forecast": "Patchy Fog then Sunny",
+    "detailed_forecast": "Patchy fog before 7am. Sunny. High near 71, with temperatures falling to around 65 in the afternoon. Southeast wind 0 to 5 mph.",
+    "wind_speed": "0 to 5 mph",
+    "wind_direction": "SE"
   },
   "seven_day_forecast": [
     {
-      "name": "New Year's Day",
-      "temperature": 68,
-      "temperature_unit": "F",
-      "short_forecast": "Mostly Sunny",
-      "detailed_forecast": "Mostly sunny. High near 68, with temperatures falling to around 65 in the afternoon. South wind around 5 mph.",
-      "wind_speed": "5 mph",
-      "wind_direction": "S"
-    },
-    {
-      "name": "Saturday",
+      "name": "Today",
       "temperature": 71,
       "temperature_unit": "F",
-      "short_forecast": "Sunny",
-      "detailed_forecast": "Sunny. High near 71, with temperatures falling to around 64 in the afternoon. Southeast wind 0 to 5 mph.",
+      "short_forecast": "Patchy Fog then Sunny",
+      "detailed_forecast": "Patchy fog before 7am. Sunny. High near 71, with temperatures falling to around 65 in the afternoon. Southeast wind 0 to 5 mph.",
       "wind_speed": "0 to 5 mph",
       "wind_direction": "SE"
     },
     {
       "name": "Sunday",
-      "temperature": 69,
+      "temperature": 71,
       "temperature_unit": "F",
-      "short_forecast": "Partly Sunny then Slight Chance Rain Showers",
-      "detailed_forecast": "A slight chance of rain showers after noon. Partly sunny, with a high near 69. Southeast wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 20%.",
+      "short_forecast": "Mostly Sunny",
+      "detailed_forecast": "Mostly sunny. High near 71, with temperatures falling to around 66 in the afternoon. Southeast wind 5 to 10 mph. New rainfall amounts less than a tenth of an inch possible.",
       "wind_speed": "5 to 10 mph",
       "wind_direction": "SE"
     },
     {
       "name": "Monday",
-      "temperature": 69,
+      "temperature": 68,
       "temperature_unit": "F",
       "short_forecast": "Showers And Thunderstorms",
-      "detailed_forecast": "Showers and thunderstorms. Mostly cloudy, with a high near 69. Southeast wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 90%.",
-      "wind_speed": "5 to 10 mph",
+      "detailed_forecast": "Showers and thunderstorms. Mostly cloudy, with a high near 68. Southeast wind around 10 mph. Chance of precipitation is 80%.",
+      "wind_speed": "10 mph",
       "wind_direction": "SE"
     },
     {
       "name": "Tuesday",
-      "temperature": 69,
+      "temperature": 67,
       "temperature_unit": "F",
       "short_forecast": "Showers And Thunderstorms Likely",
-      "detailed_forecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 69. Southeast wind 0 to 5 mph.",
-      "wind_speed": "0 to 5 mph",
-      "wind_direction": "SE"
+      "detailed_forecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 67. East wind 5 to 10 mph. Chance of precipitation is 60%.",
+      "wind_speed": "5 to 10 mph",
+      "wind_direction": "E"
     },
     {
       "name": "Wednesday",
       "temperature": 66,
       "temperature_unit": "F",
-      "short_forecast": "Slight Chance Rain Showers",
-      "detailed_forecast": "A slight chance of rain showers. Mostly cloudy, with a high near 66. East wind around 5 mph.",
+      "short_forecast": "Chance Rain Showers",
+      "detailed_forecast": "A chance of rain showers. Mostly cloudy, with a high near 66. East wind around 5 mph.",
       "wind_speed": "5 mph",
       "wind_direction": "E"
     },
     {
       "name": "Thursday",
-      "temperature": 64,
+      "temperature": 65,
       "temperature_unit": "F",
       "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny, with a high near 64. Northeast wind 0 to 5 mph.",
+      "detailed_forecast": "Partly sunny, with a high near 65. East wind 0 to 5 mph.",
       "wind_speed": "0 to 5 mph",
-      "wind_direction": "NE"
+      "wind_direction": "E"
+    },
+    {
+      "name": "Friday",
+      "temperature": 67,
+      "temperature_unit": "F",
+      "short_forecast": "Mostly Sunny then Slight Chance Rain Showers",
+      "detailed_forecast": "A slight chance of rain showers after noon. Mostly sunny, with a high near 67. Southeast wind 0 to 5 mph.",
+      "wind_speed": "0 to 5 mph",
+      "wind_direction": "SE"
     }
   ],
   "sections": [
@@ -83,6 +83,36 @@
       "description": "New Orleans city government, neighborhoods, public life, and major local developments.",
       "empty_message": "No fresh headlines were available for this category during the latest run.",
       "items": [
+        {
+          "title": "Your guide to Mardi Gras 2027 in New Orleans",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmtFY09lU0VyM245SkZNcXdOWU9ZMm4yZk0wLU5hdHhtMnRsTUdWSVkteXNub0hldjI0dWRJNl9iSGZ5aTdmRXNQLXJyQXhkeTNWQ2E0S2VqU29UUVFuSHBfRTJYZ19SNFhBamdpdlFjcnVZT0dJTkFXV0RDeE9tTHBVSUR5RUtCQVhSdm5BSktsc3RnMG10LXdUS281ZDlFSmFzWllxMW9Kc2tGWEc1dkNXZmN6OHFPRTdqWjdaZDFxdTJBbm1aSVhJYXdCNklqOWw2TnZURGlYcE1QcXJGcQ?oc=5",
+          "source": "WWLTV.com",
+          "summary": "",
+          "published": "Jan 2, 2027 4:00 AM",
+          "eyebrow": "City News",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "Mardi Gras 2027 in New Orleans: New Rules for Your Parade Spot",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ29wZVZKXzR3QWJrQ0FtTVJEd1RzdDc5RmJDeThqeFU4VzE0bTlJdHdERjlVSG1wUmZMR2dWdFQ2YnZmdmZ0VGFiOWhnRHFCM3c4XzBKVXJOUjZkTkl6ZDQ2NmxMWmhDajk1VWo4QU9CWEd6dG9KT0E1QWJmaTR5VXdFLTBUQQ?oc=5",
+          "source": "https://deeparrival.com/",
+          "summary": "",
+          "published": "Jan 1, 2027 8:33 PM",
+          "eyebrow": "City News",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "New Orleans Moves to Block Large Data Centers From Most of the City",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzV5eThySTBwSnREWnBYajctVk9ERklNU1ZVcGYwX3Ewalo1OVluMFVIYi15eWpuT093ZVpQbm9MWDdZeXJfVldXVjFaQXJwYWg2emttUlZiMGVzMGhkb1VLa3lJWnJBeG5GcEdzTUdlMmx2WGxjSGJ3OFI5M1JyTEpCaTlUVEN0T1ViOA?oc=5",
+          "source": "Yahoo",
+          "summary": "",
+          "published": "Jan 1, 2027 6:49 PM",
+          "eyebrow": "City News",
+          "location": "",
+          "calendar_url": ""
+        },
         {
           "title": "Six Flags redeveloper says financing deal nearly finished, but officials call for more detail",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVlkT1hfbUtHc2FNTk5oT2JxVE40RzE5V0VYUEpwdU9LVlF5RkV5RUNCYUVNeDJHUEV4TzNzZjBTUjVoeGtGN0J1OHJWLVBGWWhiUEs3LVc0TWM1cjNWQ0xXMURUYzRaZU55eTkteEhHQ19WdzNLdVljdlNjZ3VHUFVXMkozTmNGUjdaNVdEQ05BV3YwdjFHenlnOEg4cnR1amFiWnBuRzJfYVRRbEFSSXpuZ0FkSWlzNmRLR2I1Qmc3alQy0gHKAUFVX3lxTFBSOXJxMDJuNHlKdG1TUl9wOFVTeFFiRjQxSnNsaGZvLVZUaVlSZ3VGZGVTd0tJb3ZrZHVjNXRNTG5OcTNDV3UzVWFmUGN3Ql90Xzd2YU8xQ2hFbTlZVzQ4eVVRVjVjLTlRWS1mbWNnbEdjWDJvQS1BUlo3bHpaZkF5RG1WU0pFZGcwbjhFeUpiZExodkdzb0FmMkc1NG1qTWg0bmJZNEF0aHZmb3VzUVdEUTY1dl81NlJMTV9JeXRIMEtRYmNoN2dIUnc?oc=5",
@@ -96,7 +126,7 @@
         {
           "title": "New Orleans City Council bans NDAs amid concerns over government transparency",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOczF6Mmx2d3E1Zl80ZG9tRWFuTFNJT2RUY3JSWU1oZnhOdW8tRFhJSEFGdFpOR0lGVlF4cXYxM21KeDlqWmJWSFRWZ3pYeU9BMUs0M2pLVGpPTlp2YVJsQUtaOF9CWGZkYWhjN3BsRUU0TS1WUmdwRE5Zejh1RGJmaldPaEZRVUpGcmF4ZWVoR2haNGcxRHc3ZmtiWjZ0YThGenU0SjFtYnlEeE1Mc0RuVFMxUENtTGp0YXk1RlJKLUhDVS0wdFlWYUZYNlUyd0Q0TEhjT05NclVqQmtRcFNzbWpkQmxGRGkwalBfbWo5MTNDZmdMc3BrYw?oc=5",
-          "source": "wwltv.com",
+          "source": "WWLTV.com",
           "summary": "",
           "published": "Dec 31, 2026 12:57 AM",
           "eyebrow": "City News",
@@ -112,36 +142,6 @@
           "eyebrow": "City News",
           "location": "",
           "calendar_url": ""
-        },
-        {
-          "title": "New Orleans City Council bars members and staff from signing NDAs",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMk1FY1pRdDdyT3BZa2dSejBQMVpvYkZOVTUwYzE0YjBNQmJSYjhwMS02alZTRnJlRDAtTm9TM0JJZkNmdS1hcFhjQnl0VUJQOTZCdHRPZWZLcmp1WkxyeEh4Q3Zsbzhyc0YzWTNudDZLRG1uWVlHM250c09ldWY3TlZaM0VfYTZlRW1PS2MzRjFYaXZNRUhiV3kxQVlDdFh1UDRmbHZjejMwZUxpMlVEMWNTS2hROElfSDgxTUl0RHkyUV8welg0dlRsQlI0US1zUG1IcG1ZNk8zdUVkekJjSHowMk4zdW0zOEFmYTBYSzJPSVBk?oc=5",
-          "source": "wwltv.com",
-          "summary": "",
-          "published": "Dec 30, 2026 3:28 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans Mayor: Juvenile escapees back in custody | Watch news conference",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMU5fNW0yV05ZU3FERzVnT2NrZ2FsSG1tbzB1SkU3dXZob0VoMEVsVkVwejMwaFk4bHM0VFZWdmVGZXpxbG9xaGV4V0N1Y1hnd05uTUhLY1dESXh1VVdnakN2SFBUWklpUURLb25KOWZzdXc3T1ZNWTFEWER5VUtqajZRcDB6NnZLTzJ1cXk3Q0xCVGNtNld3OTdtWkI5enBkeDdHMG5HLWVzekRkN1p3TmxETEVxVWRicDJ2T0hUMzBCdw?oc=5",
-          "source": "KNOE",
-          "summary": "",
-          "published": "Dec 30, 2026 2:39 PM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Kansas rocks LSU New Orleans in final game of nonconference season: Takeaways",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNExOV05FVWdPX2t4OGNkZUozRk9Db1ZCeVhxekxXS0p2RUp1b0F2cy1haDlQcmNlaU1CSmRwcUljNmpiUGxUV1FpeERKN05JTmJkXzc0QlZiOGY0NUwtQU5nUDdxbUhTYUpHU1ZSQ2tkU2FvWUhaRlRmZzZ6Z2d5SUxKNnNBTHplTFhzY1NWWGpBSzJwM1HSAZYBQVVfeXFMTVNBRkFMZTBwT0R6Zlkzb0lpRmozZ1BGNWF4RzFtTVY2Y2Q0WjAyZW9nX1Q4VVVDWWZDazJrWlFqQkJkOVlqZUtHQ2hPdFZkb05iNzNWRnFpSkZxSGd3SmxheFhYYjZfV3c3bVBKbjlIWVcwZzJOWl9rU0M2Ml9ycGdHZi1PemdfbFdvNkl0bk1tNmtGYXBB?oc=5",
-          "source": "Kansas City Star",
-          "summary": "",
-          "published": "Dec 30, 2026 3:00 AM",
-          "eyebrow": "City News",
-          "location": "",
-          "calendar_url": ""
         }
       ]
     },
@@ -152,21 +152,31 @@
       "empty_message": "No fresh headlines were available for this category during the latest run.",
       "items": [
         {
-          "title": "Richard U. Mitchell Jr Obituary (2026) - New Orleans, LA - The Boyd Family Funeral Home",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcGV4QUdGb3pCdmtJTXltM3lmclV0eG5uNUhfUFNmTmM3ZmhtODVySk1fbmRyMzNhS0pBQVp4Tjg5RjdPVXJfWm5QTE0xRHhzYzlYbVBXZUFjZFQ1ckRLVlNsQmR6elFCeU5CMENfWGNRMGZZVVJLSnFJeWpxMFY2YlNkZUNGZw?oc=5",
-          "source": "Legacy | Obituary",
+          "title": "Northshore Ice Cream Shop Plans Expansion in Uptown",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnQ1eGZvdTNybFZtOENpSWkybUNqX1BLWm9IZzJla2JIS3BFU0VSalAwdWQ4MDloMVJLMWE1cG5hcTg4bU82U0xQTWpfbWx5Q3k3NURxTURwSnUyOU9qRHBsM2tqWXhVN2htSnVhREZCTENVaU9JUDI4ODdEVlA0b3VvZ1E4RzVFS255NmlZbmlvY29aLTQ2dmctbDI?oc=5",
+          "source": "Whatnow",
           "summary": "",
-          "published": "Dec 31, 2026 10:03 PM",
+          "published": "Jan 1, 2027 8:52 PM",
           "eyebrow": "Restaurants",
           "location": "",
           "calendar_url": ""
         },
         {
-          "title": "Larry Morrow Reviving His Po-boy Shop Concept",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYUJqdFl5a2xrVS1FSUh6NXFON1pfdlpYRHNyRVFBWGR2bGJSOEZRRlJEYW1MMG9SeTR1UTFTV3gzNHo4V2ZlNmFBMFRucElnRFYxWURBYkNZcEoxUFJxQl9fRlRtTmxxMFd0Nm1ISklDcXhzNlk2bEI1NE5idnZnM3F1T0FVVlJ1RUVvYU1vSkJIYWY1?oc=5",
+          "title": "Chef Menteur, New Orleans, LA",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGdkOFBuSmlpVGttcjJ5WTFOVXpmdW9UQzVLMVVkNmEybHE3OGJHNV9qb2hJT2UwcGNVWnJJUTBTdlhnVHFkNGhQdzRoU0psVmx6dWNuV0lrdUZMcGRVWEpBaDRQdWxQSGNvek9aOVh6T3N5RnNpdU4xVDdObFlfMVQxNTZZOExTWmxrYUpB?oc=5",
+          "source": "U.S. News Real Estate",
+          "summary": "",
+          "published": "Jan 1, 2027 8:35 PM",
+          "eyebrow": "Restaurants",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "Cajun Meat Market Collaboration Bringing Specialty Butcher and Seafood Shop to Houma",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGdyQjkzN3Z5b2tGSWhRLVEtelFYRXJVUzltaEg3WlNER3JCU3lnQm54bjdkdGFka0UyTmszbnNuZC1BeFd4UTl2SEtBOEYwSHlmUWR0Ry15MEJwczlLTjdieE9zcFJtYkRfeUVYR2Z3YlVZRFFmRHVDOEloT1YxTGpNTHYxUTNrbUIwaXpqYWd6dzdid1dkWmp5azlOcGNzbUt2VHFlQU9OZWhjYXBwNFp5THFOcU5tVjlFclBRVVAzUQ?oc=5",
           "source": "Whatnow",
           "summary": "",
-          "published": "Dec 31, 2026 9:39 PM",
+          "published": "Jan 1, 2027 7:58 PM",
           "eyebrow": "Restaurants",
           "location": "",
           "calendar_url": ""
@@ -192,21 +202,11 @@
           "calendar_url": ""
         },
         {
-          "title": "Man Shot Dead at New Orleans East Business, Third Fatal Chef Menteur Shooting in Weeks",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3hXUHFZT0hhUGw2bEdVNEVPQTh0OVlsZlpHTFpJM2tFWE9uSW1fT3JUMUtXajdPV09XUHJ5LUFSWFVkM3RyeS1sQVdXXzhreDNpS0h3alEwVjdqcDdDTmNVelRCb3JlcW9pTmxvYURuN3pVRlhvNVBON3psbmJQUXZHNjBOVlU1ck9fMGRMS19EX2oxUUEzcW9kbG85WTFWZGlTTms2NURQbFVQRkVpeE1xN3B4QQ?oc=5",
-          "source": "Hoodline",
+          "title": "New Orleans Museum of Art \u2013 Salon Supper Club\u2019s A Surreal Summer",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0NBTktyNHVaelFMc2RrTm11RUxsV2xiVWxiRnQ5NnRwMFNVOTZLSjdvdkdPTW9Wb1ZTQ0M3UGZHTjFUZWtxYjlRaUt0eEVud3h3ZEVLR0lVdXZMVmk0V3RqNXFRRkwyaWRPZTZidmx5eFJLMkNIb0ZvbHlyaWxCWXZFN0o0dFBBUWlJa0FWMUY0d182R3c?oc=5",
+          "source": "New Orleans Magazine",
           "summary": "",
-          "published": "Dec 31, 2026 5:19 PM",
-          "eyebrow": "Restaurants",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "Man shot, killed on Chef Menteur Highway: NOPD",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnUtZGhqMWVXTnpGZE92dk1mODdSWmg0dmpaU0pLbktRMzdrRW1aRWgxZE5NdWROeDdxWTVkS3BqTU8yZWhlM1FVNmJJaWZYRG83VnBDSDczMHdZaTREODZockNGYk1PdTNHYVJNbkhWcE5lRDYtejVPaVpVWE9TYzlTMA?oc=5",
-          "source": "WGNO",
-          "summary": "",
-          "published": "Dec 31, 2026 3:49 PM",
+          "published": "Dec 31, 2026 2:00 PM",
           "eyebrow": "Restaurants",
           "location": "",
           "calendar_url": ""
@@ -220,11 +220,11 @@
       "empty_message": "No fresh headlines were available for this category during the latest run.",
       "items": [
         {
-          "title": "New Orleans celebrates the new year with riverfront countdown",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakNUZ2g1eTlaY0RkN0RvUHRQWV9fbXM2R0pfLTN3d1B3d3F1c2tCNy1Fa3FtcGJySGFsakhFa2s4Q1V2bW5iNEVXNlFvRzJHTzY2U3AwV1VGZGNDc2FCMjlLMkhVVGhvWGstV0VPUUdQLXp0SExXS1V0NXVuWXBFUmpZOVhlYnBnSXJiNVVEUXFLWXkxa0NvRHBUNm13UFRS?oc=5",
-          "source": "WDSU",
+          "title": "John Stanton: The Year Ahead For New Orleans",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTFZNLUk0d011ZUlTeFFRODJQbGpmLW5pMExZUkdZd2Q5YXpBV3BUcHA2VW01aU5INXdYeXpSclBSblZpSHJaaVlTcWF3TUVzWXVzWjFhYVE1enBIZDdrOVFiRUx1NjE0T0RENkdHM29kTzV3VXQ1VFAwMlJEZ1ZXWnhkMjZXZXd3Z0E5YndOREJBMGZzT1diSlZxbC1jakpiRzBLNkdQNUhKd2lVQjY1SA?oc=5",
+          "source": "NOLA.com",
           "summary": "",
-          "published": "Jan 1, 2027 3:18 AM",
+          "published": "Jan 1, 2027 3:00 PM",
           "eyebrow": "Entertainment",
           "location": "",
           "calendar_url": ""
@@ -240,11 +240,11 @@
           "calendar_url": ""
         },
         {
-          "title": "Fly Boi Keno\u2019s Joyful Electric Bounce Sound",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VTlRDZEtSVXpZelpPc1hHZ1UzaEJBYWNFWXlsMmFaY0ZkbGNSSHNhU0F4UUJVLTJfcTR2VzVTZnFlZkJkUXZLV01aRS1MYUZwVDhLb1VYVkRzOENobWpReTNUMWxzSkpNT09QTnE5NTl2U1RrMHk4YUpfem8?oc=5",
-          "source": "New Orleans Magazine",
+          "title": "Essence Fest trades New Orleans for Atlanta",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYUFGU0JKX1VOR183Y0U3NjFVaFFvWFkwNGc2WjY4ZG52Q3BhVlU5NmI0WkZJRlUyaTNDMHhEZzBIV3otUHdvdng0bjk4MURDQTVLVHRBMzFGV2ZEUmhhRXd5eFFiV241QUhoM2VhSFJlcWV2RkJzd1BIU0FjNEFweWZWbTVDMkFfbVhjelFZa05fWDk5c3M4bFhCX2tmUGdCZHhUYmNaajFhQVFMXzVHQWkzOS10Q0Z3RmhYa1R0cjhqTEo2VHdRdTg0aU9ITmJFYU5ZbHRn?oc=5",
+          "source": "11Alive.com",
           "summary": "",
-          "published": "Dec 31, 2026 2:00 PM",
+          "published": "Dec 31, 2026 7:13 PM",
           "eyebrow": "Entertainment",
           "location": "",
           "calendar_url": ""
@@ -270,11 +270,11 @@
           "calendar_url": ""
         },
         {
-          "title": "New Orleans music school expands workforce training opportunities",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXdyYUphZFBPUmJhVmZTTE00MlFLZEFBV1lwSXBVU1JlclIyZFVpSkJWemtTUTJ0dzd1aVJjRjRnRjIwd0xvbVZJTmpTVncycnBNR09KaDdxWkJnQktfQzlQdFE5ZmotZkVUMUhJNVBBRHlLQjZyUUlvdVBQYWFoQjYyYzhhSEhwWFBLSWhMNmpXcFVfZ2EwdVQyNjVwamxJ?oc=5",
-          "source": "New Orleans CityBusiness",
+          "title": "New Orleans business expects boost from New Year's Eve celebrations at the Riverfront",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV3Q3c1YzT1k1eEJVdExxbnJ6XzZWQmRQNTdDUWtlNzU3anR0WDRhNk9KYWNGM3ZSek1oVUcwNWJXNHNQYmN3NExxRncxRnkxeC1SVENKNmZYRHBSSnVlOUNIeHdjSmowR29Ndkc0NFdPblAxN3VlN1ZucXVpMmxtN092aTE4NkItYzRmWjBIQTNNbEcwNGtfcmt2Y0w4TnRoOElnOXdIV2huaHNj?oc=5",
+          "source": "WDSU",
           "summary": "",
-          "published": "Dec 30, 2026 4:48 PM",
+          "published": "Dec 30, 2026 4:20 AM",
           "eyebrow": "Entertainment",
           "location": "",
           "calendar_url": ""
@@ -293,26 +293,6 @@
           "source": "The Arts Shelf",
           "summary": "",
           "published": "Dec 31, 2026 2:51 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "New Orleans music school expands workforce training opportunities",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXdyYUphZFBPUmJhVmZTTE00MlFLZEFBV1lwSXBVU1JlclIyZFVpSkJWemtTUTJ0dzd1aVJjRjRnRjIwd0xvbVZJTmpTVncycnBNR09KaDdxWkJnQktfQzlQdFE5ZmotZkVUMUhJNVBBRHlLQjZyUUlvdVBQYWFoQjYyYzhhSEhwWFBLSWhMNmpXcFVfZ2EwdVQyNjVwamxJ?oc=5",
-          "source": "New Orleans CityBusiness",
-          "summary": "",
-          "published": "Dec 30, 2026 4:48 PM",
-          "eyebrow": "Concerts + Music",
-          "location": "",
-          "calendar_url": ""
-        },
-        {
-          "title": "OffBeat Guide to New Year\u2019s Eve",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjeE9WekNrcGsyVkpoTWVGYm9zam1NaVBmM09BUmJiQ3JXOWdrcmZ1OVNuTTQ1LU01OWpIdHJfU1p1aWxoZW1IdXJNc2ZLT0dYajVrSkNKYkpZdmhaZkdGWm11X1JCQmhKUDhVQg?oc=5",
-          "source": "OffBeat Magazine",
-          "summary": "",
-          "published": "Dec 29, 2026 8:30 PM",
           "eyebrow": "Concerts + Music",
           "location": "",
           "calendar_url": ""
@@ -346,6 +326,26 @@
           "eyebrow": "Concerts + Music",
           "location": "",
           "calendar_url": ""
+        },
+        {
+          "title": "The Preeminent Event in the Cigar Box Guitar Community Returns to New Orleans!",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbTdWa2dsVS1PZXZ1amhJTG94dFlYUVpoRmJnNjEzdnNOd28tNHlqamE3YkJYVHB0SW56MjVSdFppR1VUdkwxaTRra1pqTzhURlNFN0ZnWk5xVzdqaFRDbEhrcG1UeVIzNG5DVTlQNWlLQnpyYTNQSk52OFFNbHBScXRNR3BiWnJZOWFnWVV4cllIeGZIYnRCM0dEMDhTSlBlOHpCQURoTUtUWklzblZ0T0twMUZrbDg?oc=5",
+          "source": "musicfestnews",
+          "summary": "",
+          "published": "Dec 16, 2026 1:18 AM",
+          "eyebrow": "Concerts + Music",
+          "location": "",
+          "calendar_url": ""
+        },
+        {
+          "title": "What do New Orleans Jazz Festival 2027 tickets cost? See Noah Kahan, Foo Fighters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRF82MlQzU082MkZJcjBRa0J6SzZGOURUV3B6OVA4TUZaVWZ4NVNHMWx5YkpNM19ucHBIemMwdXZabHJCcV9VSC1lcmJ0N2Yxa0tKc2V2STVFNkE2cHcyQ1VibkQ1X0V3WjZieUdWSGUzUnh6TG5rRmJsTEQ0WUJKVWwwXzBXY2R5NklSbFdwQXQ2LU1NNHlJbzVGZFV2MTVhSTEtYWRB?oc=5",
+          "source": "New York Post",
+          "summary": "",
+          "published": "Dec 14, 2026 8:00 AM",
+          "eyebrow": "Concerts + Music",
+          "location": "",
+          "calendar_url": ""
         }
       ]
     },
@@ -367,113 +367,113 @@
         },
         {
           "title": "John Lisi & Delta Funk",
-          "url": "https://www.wwoz.org/events/1427151",
+          "url": "https://www.wwoz.org/events/1427161",
           "source": "WWOZ Livewire",
           "summary": "21st Amendment. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 3:00pm",
+          "published": "Saturday, January 2 at 3:00pm",
           "eyebrow": "Event",
           "location": "21st Amendment",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=John+Lisi+%26+Delta+Funk&dates=20270101T150000%2F20270101T170000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1427151&location=21st+Amendment"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=John+Lisi+%26+Delta+Funk&dates=20270102T150000%2F20270102T170000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1427161&location=21st+Amendment"
         },
         {
-          "title": "Dr. Sick & the Late Greats",
-          "url": "https://www.wwoz.org/events/1427156",
+          "title": "Naomie April & the Nocturnes",
+          "url": "https://www.wwoz.org/events/1427166",
           "source": "WWOZ Livewire",
           "summary": "21st Amendment. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 8:00pm",
+          "published": "Saturday, January 2 at 8:00pm",
           "eyebrow": "Event",
           "location": "21st Amendment",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dr.+Sick+%26+the+Late+Greats&dates=20270101T200000%2F20270101T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1427156&location=21st+Amendment"
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Naomie+April+%26+the+Nocturnes&dates=20270102T200000%2F20270102T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1427166&location=21st+Amendment"
         },
         {
-          "title": "David Sigler",
-          "url": "https://www.wwoz.org/events/1428431",
+          "title": "And Then Came Humans",
+          "url": "https://www.wwoz.org/events/1433336",
           "source": "WWOZ Livewire",
-          "summary": "Bacchanal (OUTDOORS). Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 1:00pm",
+          "summary": "30/90. Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 2:00pm",
           "eyebrow": "Event",
-          "location": "Bacchanal (OUTDOORS)",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=David+Sigler&dates=20270101T130000%2F20270101T150000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428431&location=Bacchanal+%28OUTDOORS%29"
+          "location": "30/90",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=And+Then+Came+Humans&dates=20270102T140000%2F20270102T160000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1433336&location=30%2F90"
         },
         {
-          "title": "Willie Green III",
-          "url": "https://www.wwoz.org/events/1428436",
+          "title": "Quimbo Quimbumbia",
+          "url": "https://www.wwoz.org/events/1433341",
           "source": "WWOZ Livewire",
-          "summary": "Bacchanal (OUTDOORS). Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 7:00pm",
+          "summary": "30/90. Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 5:00pm",
           "eyebrow": "Event",
-          "location": "Bacchanal (OUTDOORS)",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Willie+Green+III&dates=20270101T190000%2F20270101T210000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428436&location=Bacchanal+%28OUTDOORS%29"
-        },
-        {
-          "title": "The New Orleans Rug Cutters",
-          "url": "https://www.wwoz.org/events/1428256",
-          "source": "WWOZ Livewire",
-          "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 11:00am",
-          "eyebrow": "Event",
-          "location": "Bamboula's",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+New+Orleans+Rug+Cutters&dates=20270101T110000%2F20270101T130000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428256&location=Bamboula%27s"
-        },
-        {
-          "title": "Lyndsey Smith",
-          "url": "https://www.wwoz.org/events/1428286",
-          "source": "WWOZ Livewire",
-          "summary": "Blue Nile. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 10:00pm",
-          "eyebrow": "Event",
-          "location": "Blue Nile",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lyndsey+Smith&dates=20270101T220000%2F20270102T000000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428286&location=Blue+Nile"
-        },
-        {
-          "title": "DJ WestBankRed",
-          "url": "https://www.wwoz.org/events/1428306",
-          "source": "WWOZ Livewire",
-          "summary": "Blue Nile - Balcony Room. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 10:00pm",
-          "eyebrow": "Event",
-          "location": "Blue Nile - Balcony Room",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DJ+WestBankRed&dates=20270101T220000%2F20270102T000000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428306&location=Blue+Nile+-+Balcony+Room"
-        },
-        {
-          "title": "Kim In the Wind",
-          "url": "https://www.wwoz.org/events/1428811",
-          "source": "WWOZ Livewire",
-          "summary": "BMC. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 7:00pm",
-          "eyebrow": "Event",
-          "location": "BMC",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kim+In+the+Wind&dates=20270101T190000%2F20270101T210000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428811&location=BMC"
+          "location": "30/90",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quimbo+Quimbumbia&dates=20270102T170000%2F20270102T190000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1433341&location=30%2F90"
         },
         {
           "title": "Big Mike & The R&B Kings",
-          "url": "https://www.wwoz.org/events/1428816",
+          "url": "https://www.wwoz.org/events/1433346",
           "source": "WWOZ Livewire",
-          "summary": "BMC. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 10:00pm",
+          "summary": "30/90. Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 8:00pm",
           "eyebrow": "Event",
-          "location": "BMC",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Big+Mike+%26+The+R%26B+Kings&dates=20270101T220000%2F20270102T000000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428816&location=BMC"
+          "location": "30/90",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Big+Mike+%26+The+R%26B+Kings&dates=20270102T200000%2F20270102T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1433346&location=30%2F90"
         },
         {
-          "title": "April Spain",
-          "url": "https://www.wwoz.org/events/1429251",
+          "title": "Bettis + 3rd Degree",
+          "url": "https://www.wwoz.org/events/1433351",
           "source": "WWOZ Livewire",
-          "summary": "Bourbon O Bar at The Bourbon Orleans Hotel. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 4:00pm",
+          "summary": "30/90. Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 11:00pm",
           "eyebrow": "Event",
-          "location": "Bourbon O Bar at The Bourbon Orleans Hotel",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=April+Spain&dates=20270101T160000%2F20270101T180000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1429251&location=Bourbon+O+Bar+at+The+Bourbon+Orleans+Hotel"
+          "location": "30/90",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bettis+%2B+3rd+Degree&dates=20270102T230000%2F20270103T010000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1433351&location=30%2F90"
         },
         {
-          "title": "Jont\u00e9 Mayon",
-          "url": "https://www.wwoz.org/events/1429256",
+          "title": "Miles Berry",
+          "url": "https://www.wwoz.org/events/1428441",
           "source": "WWOZ Livewire",
-          "summary": "Bourbon O Bar at The Bourbon Orleans Hotel. Tap through for the full listing and latest schedule details.",
-          "published": "Friday, January 1 at 8:00pm",
+          "summary": "Bacchanal (OUTDOORS). Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 1:00pm",
           "eyebrow": "Event",
-          "location": "Bourbon O Bar at The Bourbon Orleans Hotel",
-          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jont%C3%A9+Mayon&dates=20270101T200000%2F20270101T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1429256&location=Bourbon+O+Bar+at+The+Bourbon+Orleans+Hotel"
+          "location": "Bacchanal (OUTDOORS)",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Miles+Berry&dates=20270102T130000%2F20270102T150000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428441&location=Bacchanal+%28OUTDOORS%29"
+        },
+        {
+          "title": "Boma Bango",
+          "url": "https://www.wwoz.org/events/1428446",
+          "source": "WWOZ Livewire",
+          "summary": "Bacchanal (OUTDOORS). Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 7:00pm",
+          "eyebrow": "Event",
+          "location": "Bacchanal (OUTDOORS)",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boma+Bango&dates=20270102T190000%2F20270102T210000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1428446&location=Bacchanal+%28OUTDOORS%29"
+        },
+        {
+          "title": "Johnny Mastro & Blue Midnight",
+          "url": "https://www.wwoz.org/events/1425676",
+          "source": "WWOZ Livewire",
+          "summary": "Bamboula's. Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 6:30pm",
+          "eyebrow": "Event",
+          "location": "Bamboula's",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Johnny+Mastro+%26+Blue+Midnight&dates=20270102T183000%2F20270102T203000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1425676&location=Bamboula%27s"
+        },
+        {
+          "title": "Oh Yeah! ft. Peter Harris, Ed Perkins, Wes \"Warmdaddy\" Anderson, Joe Ashlar, and Gerald Watkins",
+          "url": "https://www.wwoz.org/events/1430916",
+          "source": "WWOZ Livewire",
+          "summary": "Bayou Bar at the Pontchartrain. Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 8:00pm",
+          "eyebrow": "Event",
+          "location": "Bayou Bar at the Pontchartrain",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Oh+Yeah%21+ft.+Peter+Harris%2C+Ed+Perkins%2C+Wes+%22Warmdaddy%22+Anderson%2C+Joe+Ashlar%2C+and+Gerald+Watkins&dates=20270102T200000%2F20270102T220000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1430916&location=Bayou+Bar+at+the+Pontchartrain"
+        },
+        {
+          "title": "Oh Yeah! ft. Peter Harris, Ed Perkins, Wes \"Warmdaddy\" Anderson, Joe Ashlar, and Gerald Watkins",
+          "url": "https://www.wwoz.org/events/1430911",
+          "source": "WWOZ Livewire",
+          "summary": "Bayou Bar at the Pontchartrain. Tap through for the full listing and latest schedule details.",
+          "published": "Saturday, January 2 at 10:00pm",
+          "eyebrow": "Event",
+          "location": "Bayou Bar at the Pontchartrain",
+          "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Oh+Yeah%21+ft.+Peter+Harris%2C+Ed+Perkins%2C+Wes+%22Warmdaddy%22+Anderson%2C+Joe+Ashlar%2C+and+Gerald+Watkins&dates=20270102T220000%2F20270103T000000&ctz=America%2FChicago&details=Source%3A+https%3A%2F%2Fwww.wwoz.org%2Fevents%2F1430911&location=Bayou+Bar+at+the+Pontchartrain"
         }
       ]
     }
